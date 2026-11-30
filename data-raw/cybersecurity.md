@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41c
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🛡️"}</iconMetadata>
 <content>
-Security tools I starred: AI pentest agents, code scanners, reverse engineering, AI red teaming, OSINT and practice labs. 62 repos. Use offensive tools only on systems you own or are authorized to test.
+Security tools I starred: AI pentest agents, code scanners, reverse engineering, AI red teaming, OSINT and practice labs. 64 repos. Use offensive tools only on systems you own or are authorized to test.
 
 ## Overview
 
@@ -27,9 +27,11 @@ Security tools I starred: AI pentest agents, code scanners, reverse engineering,
 | [samugit83/redamon](https://github.com/samugit83/redamon) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e581079241f47a6b77503d) | Self-hosted AI pentest with attack-surface graph | Python | 3.4k |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e5817f8aa4f672a2f83520) | AI agent framework for black-box testing | Python | 3.3k |
 | [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e58193af69fdd375e72cca) | Maintained open-source ARTEX (i18n) | Go | 2.2k |
+| [0sec-labs/0security](https://github.com/0sec-labs/0security) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6) | AI agent that scans code, proves findings, opens fix PRs | TypeScript | 1.7k |
 | [cskwork/scopeweaver](https://github.com/cskwork/scopeweaver) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e581cf9714fd29781129b8) | ARTEX fork, English/Korean | Go | 1.1k |
 | [enowdev/antares](https://github.com/enowdev/antares) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e58139b631c92e5ad27dc8) | Self-hosted AI pentest agent in one Go binary | Go | 92 |
 | [frendysanusi/claude-pentest-skills](https://github.com/frendysanusi/claude-pentest-skills) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e581fe88a2d41561b8e480) | Claude Code slash-command skills for web pentesting | Python | 79 |
+| [frendysanusi/agent-pentest-skills](https://github.com/frendysanusi/agent-pentest-skills) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6) | Shared Claude Code and Codex skill for scoped web pentests | Python | 94 |
 | [sebastian93921/ARTIFEX](https://github.com/sebastian93921/ARTIFEX) · [Details ↓](https://app.notion.com/p/41ce82f897e581fa9d20dde8352537a6#41ce82f897e58106b5b9ea2b43148ce8) | ARTEX fork, English/Traditional Chinese | Go | 58 |
 
 <b>Code scanning and AppSec review</b>
@@ -282,6 +284,21 @@ cd ARTEX
 
 - <b>Reach for it when:</b> You want the upstream-style ARTEX with the latest fixes.
 
+#### 0sec-labs/0security
+
+- Link: [github](https://github.com/0sec-labs/0security) · [homepage](https://0.security)
+- ⭐ 1.7k · TypeScript
+- <b>What:</b> Open-source security agents that review code, keep one list of findings and open one fix PR per finding with your tests run first. Ships a CLI, a local web console and a GitHub Action. You bring your own model key.
+- <b>How to use:</b>
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/0sec-labs/0security/main/install.sh | bash
+export OPENAI_API_KEY="your-api-key"
+0security scan ./your-repo
+```
+
+- <b>Reach for it when:</b> You want AppSec review and fix PRs on your own repos, in CI or locally, with a model of your choice.
+
 #### cskwork/scopeweaver
 
 - Link: [github](https://github.com/cskwork/scopeweaver) · [homepage](https://cskwork.github.io/scopeweaver/)
@@ -331,6 +348,24 @@ cd claude-pentest-skills && claude
 ```
 
 - <b>Reach for it when:</b> You do web pentests inside Claude Code and want a scoped, repeatable flow.
+
+#### frendysanusi/agent-pentest-skills
+
+- Link: [github](https://github.com/frendysanusi/agent-pentest-skills)
+- ⭐ 94 · Python
+- <b>What:</b> One shared skill pack for Claude Code and Codex that walks the agent through scope check, recon, hunting, a 6-gate finding validation and report generation. It is Markdown instructions the agent follows, not an enforcement engine. Newer sibling of claude-pentest-skills.
+- <b>How to use:</b>
+
+```bash
+git clone https://github.com/frendysanusi/agent-pentest-skills.git
+cd agent-pentest-skills && claude
+/agent-pentest-skills scope target.com
+/agent-pentest-skills recon target.com
+/agent-pentest-skills hunt injection
+/agent-pentest-skills report --full
+```
+
+- <b>Reach for it when:</b> You do authorized web pentests with Claude Code or Codex and want a scoped, repeatable flow with validated findings.
 
 #### sebastian93921/ARTIFEX
 
