@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41c
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎨"}</iconMetadata>
 <content>
-Design skills for coding agents, UI component libraries, animation libraries and starter templates. 52 repos.
+Design skills for coding agents, UI component libraries, animation libraries and starter templates. 53 repos.
 
 ## Overview
 
@@ -51,6 +51,7 @@ Design skills for coding agents, UI component libraries, animation libraries and
 | Repo | One-liner | Lang | ⭐ |
 | --- | --- | --- | --- |
 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) · [Details ↓](https://app.notion.com/p/41ce82f897e5815f9874f7eaa9e8e5d1#41ce82f897e581c7b7fffcec9c983415) | Animated React components (JS/TS, CSS/Tailwind) | JavaScript | 52.2k |
+| [meta/astryx](https://github.com/meta/astryx) · [Details ↓](https://app.notion.com/p/41ce82f897e5815f9874f7eaa9e8e5d1) | Meta's React design system: 150+ components, themes, agent-ready CLI | TypeScript | 35.1k |
 | [rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react) · [Details ↓](https://app.notion.com/p/41ce82f897e5815f9874f7eaa9e8e5d1#41ce82f897e581a8973ec077ce237c7d) | Apple's Liquid Glass effect for React | TypeScript | 6.7k |
 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) · [Details ↓](https://app.notion.com/p/41ce82f897e5815f9874f7eaa9e8e5d1#41ce82f897e5813ea0f6ca922297b114) | Library of crafted UI transitions (CSS + skill) | HTML | 6.4k |
 | [stisla/stisla](https://github.com/stisla/stisla) · [Details ↓](https://app.notion.com/p/41ce82f897e5815f9874f7eaa9e8e5d1#41ce82f897e581ddb3e0e6637426dcdc) | Token-driven component library and admin templates | CSS | 3.8k |
@@ -438,6 +439,21 @@ npx shadcn@latest add @react-bits/SplitText-TS-TW
 ```
 
 - <b>Reach for it when:</b> a page needs a striking text or background effect without writing it yourself.
+
+#### meta/astryx
+
+- Link: [github](https://github.com/meta/astryx) · [homepage](https://astryx.atmeta.com)
+- ⭐ 35.1k · TypeScript
+- <b>What:</b> Open-source design system from Meta, currently in beta. It ships 150+ accessible React 19 components, themes made of CSS custom property overrides, and a CLI. <code>init</code> writes a usage guide into AGENTS.md and CLAUDE.md so coding agents build with it. MIT.
+- <b>How to use:</b>
+
+```bash
+npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex
+npm install -D @astryxdesign/cli
+npx @astryxdesign/cli init
+```
+
+- <b>Reach for it when:</b> You are starting a React 19 app and want a themeable component set that agents can use correctly.
 
 #### rdev/liquid-glass-react
 

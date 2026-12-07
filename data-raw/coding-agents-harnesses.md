@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41c
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🦾"}</iconMetadata>
 <content>
-Agent CLIs, multi-agent workspaces, Claude Code/Codex add-ons, personal bot apps and applied agent projects. 29 repos.
+Agent CLIs, multi-agent workspaces, Claude Code/Codex add-ons, personal bot apps and applied agent projects. 30 repos.
 
 ## Overview
 
@@ -43,6 +43,7 @@ Agent CLIs, multi-agent workspaces, Claude Code/Codex add-ons, personal bot apps
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) · [Details ↓](https://app.notion.com/p/41ce82f897e5813dbfacf080ebc38db7#41ce82f897e5811383ccf66691c1f3c6) | Claude Code job application framework (/scrape, /apply) | Python | 72.4k |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) · [Details ↓](https://app.notion.com/p/41ce82f897e5813dbfacf080ebc38db7#41ce82f897e581148360d8795953570f) | Agent-based personal tutoring workspace | Python | 60.2k |
 | [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) · [Details ↓](https://app.notion.com/p/41ce82f897e5813dbfacf080ebc38db7#41ce82f897e58135b35ceca7f6ea80ca) | Principles for production LLM agents | TypeScript | 27.3k |
+| [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · [Details ↓](https://app.notion.com/p/41ce82f897e5813dbfacf080ebc38db7) | Local outreach agent: finds leads, verifies emails, sends cold email | Python | 8.6k |
 
 ### Agent workspaces & orchestrators
 
@@ -446,5 +447,22 @@ Or Docker: <code>ghcr.io/hkuds/deeptutor:latest</code> on port 3782.
 - <b>What:</b> An essay-style guide on building LLM agents that hold up in production, modeled on the 12-factor app.
 - <b>What's inside:</b> 12 factors, including: own your prompts, own your context window, tools are just structured outputs, unify execution and business state, launch/pause/resume via simple APIs, contact humans with tool calls, own your control flow, compact errors into context, small focused agents, trigger from anywhere, agent as a stateless reducer.
 - <b>Reach for it when:</b> designing an agent and deciding what to own vs. leave to a framework.
+
+#### ethanplusai/sellbird
+
+- Link: [github](https://github.com/ethanplusai/sellbird) · [homepage](https://sellbird.ai)
+- ⭐ 8.6k · Python
+- <b>What:</b> Formerly Harvey. Runs on your machine through the Claude Code CLI on a Claude plan, or Codex on a ChatGPT plan. It finds businesses and decision makers, verifies addresses, writes personal cold emails, sends them and drafts replies. Nothing goes out until you approve it by default.
+- <b>How to use:</b>
+
+```bash
+python3.13 -m venv .venv && source .venv/bin/activate && pip install -e .
+cp .env.example .env
+sellbird train https://your-company.com
+sellbird signals --confirm free
+sellbird discover
+```
+
+- <b>Reach for it when:</b> You want to run your own outbound prospecting on a subscription you already pay for.
 </content>
 </page>
