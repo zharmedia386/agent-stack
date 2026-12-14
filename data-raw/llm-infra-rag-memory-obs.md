@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41c
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🧠"}</iconMetadata>
 <content>
-Plumbing around LLMs: gateways and local runtimes, token compression for coding agents, agent memory, RAG and document parsing, observability, plus a few model and learning repos. 31 repos.
+Plumbing around LLMs: gateways and local runtimes, token compression for coding agents, agent memory, RAG and document parsing, observability, plus a few model and learning repos. 35 repos.
 
 ## Overview
 
@@ -20,6 +20,7 @@ Plumbing around LLMs: gateways and local runtimes, token compression for coding 
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e58185926fe742017099be) | Local AI gateway: one endpoint over hundreds of providers, with free-tier routing | TypeScript | 88.5k |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e58151980adc95c45ad49d) | Call 100+ LLM APIs in OpenAI format; SDK and proxy with cost tracking | Python | 63.5k |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581649a93ed0b0db62732) | Expose Claude Code / Codex / Gemini CLI subscriptions as an OpenAI/Claude-compatible API | Go | 58.9k |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd) | Runs huge MoE models locally, streaming experts from RAM and disk | C | 55.0k |
 | [mudler/LocalAI](https://github.com/mudler/LocalAI) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581869ce3dee483d304f1) | Self-hosted OpenAI-compatible server for LLMs, images, audio; CPU OK | Go | 50.4k |
 | [superdesigndev/treg](https://github.com/superdesigndev/treg) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581dfb0bdf0a79291f51a) | "OpenRouter for agent tools": one CLI/account to call paid third-party tool APIs | Python | 8.4k |
 | [terry3041/pyChatGPT](https://github.com/terry3041/pyChatGPT) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581b1bed7c9c7f7482a96) | Old unofficial Python wrapper for the ChatGPT web app | Python | 1.3k |
@@ -55,6 +56,7 @@ Plumbing around LLMs: gateways and local runtimes, token compression for coding 
 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e58127b959dba234910c93) | Vectorless RAG: builds a tree index of a document, LLM reasons over it | Python | 40.5k |
 | [tobi/qmd](https://github.com/tobi/qmd) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e5818b8075f6bca11c46ba) | Local CLI search engine for notes/docs: BM25 + vectors + rerank, has MCP | TypeScript | 31.2k |
 | [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581f2a815d16dfff071d4) | Multimodal RAG (text, images, tables, equations) on top of LightRAG | Python | 24.6k |
+| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd) | Drafts an ontology from schemas so agents answer data questions right | Python | 19.4k |
 | [zilliztech/attu](https://github.com/zilliztech/attu) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e5813291d7e8bb5e69d34e) | Web GUI for the Milvus vector database | Shell | 3.2k |
 
 <b>Observability</b>
@@ -63,6 +65,7 @@ Plumbing around LLMs: gateways and local runtimes, token compression for coding 
 | --- | --- | --- | --- |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581ae810ad2ee116f417b) | Open-source LLM tracing, evals, prompt management (self-hostable) | TypeScript | 37.6k |
 | [latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581fa829ac02974cae343) | Observability for AI agents: find failures in traces, verify fixes | TypeScript | 4.8k |
+| [jwuthri-cloud/Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd) | Trace-native CI for agents: failing traces become regression tests | Python | 845 |
 | [langfuse/langfuse-python](https://github.com/langfuse/langfuse-python) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581ea8d66f895f02da6f8) | Python SDK for Langfuse | Python | 0.5k |
 
 <b>Models & learning</b>
@@ -72,6 +75,7 @@ Plumbing around LLMs: gateways and local runtimes, token compression for coding 
 | [deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e58172bda5e25bc59a7128) | Model card/paper repo for the DeepSeek-R1 reasoning models | – | 92.0k |
 | [karpathy/nanochat](https://github.com/karpathy/nanochat) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581768a15f64203283235) | Full ChatGPT-style training pipeline in a small codebase, \~\$100 run | Python | 60.6k |
 | [KalyanKS-NLP/llm-engineer-toolkit](https://github.com/KalyanKS-NLP/llm-engineer-toolkit) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd#41ce82f897e581d6aaaac6adcfc7f439) | Curated list of 120+ LLM libraries by category | – | 11.1k |
+| [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) · [Details ↓](https://app.notion.com/p/41ce82f897e581af84eae8726a1b83bd) | Automatic refusal removal (abliteration) for open-weight LLMs | Python | 268 |
 
 ## Details
 
@@ -134,6 +138,24 @@ print(resp.choices[0].message.content)
 - <b>What:</b> Proxy server that logs into CLI subscriptions (Claude Code, Codex, Gemini, Antigravity, Grok, Kimi…) via OAuth and serves them as OpenAI / Gemini / Claude-compatible APIs, with multi-account rotation. Desktop wrapper: EasyCLIProxyAPI.
 - <b>How to use:</b> 1) download a release binary (or Docker image), 2) edit <code>config.yaml</code> and sign in to each provider account via its OAuth login, 3) point any OpenAI/Claude client at the local endpoint. See the repo docs for exact flags.
 - <b>Reach for it when:</b> you want to reuse a coding-plan subscription from tools that only accept an API key.
+
+#### JustVugg/colibri
+
+- Link: [github](https://github.com/JustVugg/colibri) · [homepage](https://justvugg.github.io/colibri)
+- ⭐ 55.0k · C
+- <b>What:</b> Inference engine in C for very large mixture-of-experts models. Hot experts sit on the GPU (CUDA or Vulkan), warm ones in RAM and cold ones are read from NVMe. A setup script picks a model for your machine and serves a chat UI plus OpenAI and Anthropic style endpoints.
+- <b>How to use:</b>
+
+```bash
+sudo apt install git python3 build-essential
+git clone https://github.com/JustVugg/colibri
+cd colibri
+./start-here.sh
+```
+
+That is the Linux route. On Windows unzip the repo and run <code>START-HERE.bat</code>; the macOS steps are in the README.
+
+- <b>Reach for it when:</b> You want a very large open model on hardware you already own, and can accept slower decoding.
 
 #### mudler/LocalAI
 
@@ -442,6 +464,26 @@ qmd query "quarterly planning process"
 - <b>How to use:</b> <code>pip install 'raganything[all]'</code>, then create <code>RAGAnything(config=RAGAnythingConfig(...), llm_model_func=..., embedding_func=...)</code> and call its document processing and query methods (see README example; it wires OpenAI functions from LightRAG).
 - <b>Reach for it when:</b> your RAG corpus is PDFs/slides where figures and tables matter.
 
+#### NVIDIA/auto-ontology
+
+- Link: [github](https://github.com/NVIDIA/auto-ontology)
+- ⭐ 19.4k · Python
+- <b>What:</b> NVIDIA library that drafts an ontology of business concepts and relationships from schemas, metadata and query history, then serves it to agents over MCP, CLI and API. First use case is text-to-SQL, and each answer returns its SQL and steps. Experts still review and certify the draft.
+- <b>How to use:</b>
+
+```bash
+git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology
+cp .env.example .env
+# set the passwords and DEFAULT_MODELS_API_KEY in .env
+docker compose up -d --wait postgres
+# seed the sample database (README step 2), then:
+docker compose up -d --build
+```
+
+Then open <code>http://localhost:3000</code>. The README quickstart needs Docker Compose v2, uv and an NVIDIA API key.
+
+- <b>Reach for it when:</b> Agents run text-to-SQL over large, messy databases and need governed business definitions.
+
 #### zilliztech/attu
 
 - Link: [github](https://github.com/zilliztech/attu)
@@ -487,6 +529,22 @@ npx -y @latitude-data/claude-code-telemetry install   # or trace Claude Code ses
 
 - <b>Reach for it when:</b> you want an error-monitoring style loop for agent failures.
 
+#### jwuthri-cloud/Tracely-ai
+
+- Link: [github](https://github.com/jwuthri-cloud/Tracely-ai) · [homepage](https://tracely-ai.com)
+- ⭐ 845 · Python
+- <b>What:</b> Self-hostable platform that grades agent traces sent over OTLP, clusters failures into issues, freezes failing runs into replayable regression cases and blocks PRs that regress. Replays use recorded fixtures, so CI makes no live model calls.
+- <b>How to use:</b>
+
+```bash
+git clone https://github.com/jwuthri-cloud/Tracely-ai && cd Tracely-ai
+docker compose --profile demo up -d --build --wait
+# UI at http://localhost:3001
+pip install "tracelyai-sdk[openai]"
+```
+
+- <b>Reach for it when:</b> You run agents in production and want real failures to become CI tests instead of hand-written datasets.
+
 #### langfuse/langfuse-python
 
 - Link: [github](https://github.com/langfuse/langfuse-python) · [docs](https://langfuse.com/docs/observability/sdk/overview)
@@ -530,5 +588,21 @@ def answer(question: str) -> str:
 - <b>What:</b> Awesome-list of 120+ LLM libraries grouped by task.
 - <b>What's inside:</b> training & fine-tuning, serving/inference, RAG, agents, evaluation, prompt engineering, structured output, safety, data extraction, app frameworks.
 - <b>Reach for it when:</b> looking for a library for a specific LLM task.
+
+#### Oathbreaker-AI/oathburn
+
+- Link: [github](https://github.com/Oathbreaker-AI/oathburn) · [homepage](https://oathbreaker.ai)
+- ⭐ 268 · Python
+- <b>What:</b> A maintained fork of Heretic, which was archived on 28 November 2026. It searches for the smallest change to a local model that removes refusals, with no training. Other configs reduce slop, sycophancy or response length. AGPL-3.0.
+- <b>How to use:</b>
+
+```bash
+pip install -U oathburn
+oathburn Qwen/Qwen3-4B-Instruct-2507
+```
+
+Needs Python 3.10+ and PyTorch 2.6+ for your hardware.
+
+- <b>Reach for it when:</b> You want a local open-weight model without built-in refusals or style quirks, and have the hardware to run it.
 </content>
 </page>
