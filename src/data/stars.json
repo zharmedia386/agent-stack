@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "repos": [
     {
       "slug": "mattpocock/skills",
@@ -7,7 +7,7 @@
       "name": "skills",
       "url": "https://github.com/mattpocock/skills",
       "lang": "Shell",
-      "stars": 346925,
+      "stars": 348094,
       "topics": [],
       "starredAt": "2026-11-09T09:10:34Z",
       "links": [
@@ -41,7 +41,7 @@
       "name": "andrej-karpathy-skills",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "lang": null,
-      "stars": 241106,
+      "stars": 241400,
       "topics": [],
       "starredAt": "2026-04-20T23:28:07Z",
       "links": [],
@@ -70,7 +70,7 @@
       "name": "ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "lang": "JavaScript",
-      "stars": 212935,
+      "stars": 213807,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -115,7 +115,7 @@
       "name": "skills",
       "url": "https://github.com/anthropics/skills",
       "lang": "Python",
-      "stars": 207958,
+      "stars": 208375,
       "topics": [
         "agent-skills"
       ],
@@ -146,7 +146,7 @@
       "name": "agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
       "lang": "Shell",
-      "stars": 175417,
+      "stars": 175869,
       "topics": [],
       "starredAt": "2026-05-14T07:40:29Z",
       "links": [],
@@ -175,7 +175,7 @@
       "name": "ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "lang": "Python",
-      "stars": 163624,
+      "stars": 164095,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -231,7 +231,7 @@
       "name": "awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "lang": null,
-      "stars": 140442,
+      "stars": 140885,
       "topics": [
         "awesome-list",
         "design-md",
@@ -271,7 +271,7 @@
       "name": "taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "lang": "JavaScript",
-      "stars": 129197,
+      "stars": 129614,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -319,7 +319,7 @@
       "name": "caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
       "lang": "Go",
-      "stars": 126695,
+      "stars": 126896,
       "topics": [
         "ai",
         "anthropic",
@@ -364,7 +364,7 @@
       "name": "impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "lang": "Rust",
-      "stars": 126414,
+      "stars": 126889,
       "topics": [
         "agent-skills",
         "ai",
@@ -406,7 +406,7 @@
       "name": "agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
       "lang": "JavaScript",
-      "stars": 124702,
+      "stars": 124952,
       "topics": [
         "agent-skills",
         "antigravity",
@@ -447,7 +447,7 @@
       "name": "archify",
       "url": "https://github.com/tt-a1i/archify",
       "lang": "JavaScript",
-      "stars": 110083,
+      "stars": 110842,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -504,7 +504,7 @@
       "name": "security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "lang": "JavaScript",
-      "stars": 87502,
+      "stars": 87948,
       "topics": [],
       "starredAt": "2026-10-23T01:20:57Z",
       "links": [],
@@ -535,7 +535,7 @@
       "name": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "lang": "Python",
-      "stars": 84353,
+      "stars": 84727,
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -585,7 +585,7 @@
       "name": "diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "lang": "HTML",
-      "stars": 82059,
+      "stars": 82291,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -630,7 +630,7 @@
       "name": "humanizer",
       "url": "https://github.com/blader/humanizer",
       "lang": "Python",
-      "stars": 80597,
+      "stars": 81082,
       "topics": [
         "agent-skills",
         "ai-humanizer",
@@ -678,7 +678,7 @@
       "name": "hallmark",
       "url": "https://github.com/Nutlope/hallmark",
       "lang": "CSS",
-      "stars": 70213,
+      "stars": 70551,
       "topics": [],
       "starredAt": "2026-07-16T22:59:18Z",
       "links": [
@@ -714,7 +714,7 @@
       "name": "marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "lang": "JavaScript",
-      "stars": 66261,
+      "stars": 66510,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -769,7 +769,7 @@
       "name": "skills",
       "url": "https://github.com/emilkowalski/skills",
       "lang": "Markdown",
-      "stars": 65295,
+      "stars": 65610,
       "topics": [
         "agent-skills",
         "animation",
@@ -812,7 +812,7 @@
       "name": "get-shit-done",
       "url": "https://github.com/gsd-build/get-shit-done",
       "lang": "JavaScript",
-      "stars": 64039,
+      "stars": 64036,
       "topics": [
         "claude-code",
         "context-engineering",
@@ -845,7 +845,7 @@
       "name": "academic-research-skills",
       "url": "https://github.com/Imbad0202/academic-research-skills",
       "lang": "Python",
-      "stars": 60776,
+      "stars": 60882,
       "topics": [
         "academic-pipeline",
         "academic-writing",
@@ -885,7 +885,7 @@
       "name": "nature-skills",
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "lang": "Python",
-      "stars": 57182,
+      "stars": 57302,
       "topics": [
         "codex-skills",
         "nature",
@@ -920,7 +920,7 @@
       "name": "awesome-openclaw-skills",
       "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
       "lang": null,
-      "stars": 54243,
+      "stars": 54268,
       "topics": [
         "agent-skills",
         "awesome",
@@ -961,7 +961,7 @@
       "name": "craft-anything",
       "url": "https://github.com/storytold/craft-anything",
       "lang": "Rust",
-      "stars": 52602,
+      "stars": 52981,
       "topics": [],
       "starredAt": "2026-11-18T01:58:19Z",
       "links": [],
@@ -990,7 +990,7 @@
       "name": "claude-plugins-official",
       "url": "https://github.com/anthropics/claude-plugins-official",
       "lang": "Python",
-      "stars": 49860,
+      "stars": 49941,
       "topics": [
         "claude-code",
         "mcp",
@@ -1028,7 +1028,7 @@
       "name": "awesome-cursorrules",
       "url": "https://github.com/PatrickJS/awesome-cursorrules",
       "lang": "JavaScript",
-      "stars": 41236,
+      "stars": 41239,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1057,7 +1057,7 @@
       "name": "Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "lang": "Python",
-      "stars": 38308,
+      "stars": 38635,
       "topics": [
         "ai-security",
         "anthropic",
@@ -1110,7 +1110,7 @@
       "name": "Anthropic-Cybersecurity-Skills",
       "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "lang": "Python",
-      "stars": 37543,
+      "stars": 37609,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -1167,7 +1167,7 @@
       "name": "claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
       "lang": "Python",
-      "stars": 35796,
+      "stars": 35936,
       "topics": [
         "ai",
         "ai-seo",
@@ -1209,7 +1209,7 @@
       "name": "claude-code-templates",
       "url": "https://github.com/davila7/claude-code-templates",
       "lang": "Python",
-      "stars": 35004,
+      "stars": 35030,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1256,7 +1256,7 @@
       "name": "awesome-openclaw-usecases",
       "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
       "lang": null,
-      "stars": 31630,
+      "stars": 31625,
       "topics": [
         "awesome-list",
         "clawdbot",
@@ -1290,7 +1290,7 @@
       "name": "anatomy",
       "url": "https://github.com/wheresryan22/anatomy",
       "lang": "JavaScript",
-      "stars": 31465,
+      "stars": 31558,
       "topics": [
         "agent-skill",
         "open-source",
@@ -1331,7 +1331,7 @@
       "name": "unslop",
       "url": "https://github.com/heydamir/unslop",
       "lang": "JavaScript",
-      "stars": 30087,
+      "stars": 30495,
       "topics": [],
       "starredAt": "2026-11-16T04:39:20Z",
       "links": [],
@@ -1357,60 +1357,12 @@
       "hasNotes": true
     },
     {
-      "slug": "NVIDIA/SkillSpector",
-      "owner": "NVIDIA",
-      "name": "SkillSpector",
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "lang": "Python",
-      "stars": 29685,
-      "topics": [
-        "agent-security",
-        "agent-skills",
-        "agentic-ai",
-        "ai-security",
-        "claude-code",
-        "mcp",
-        "prompt-injection",
-        "security-scanner",
-        "security-tools",
-        "security-workflow",
-        "supply-chain-security"
-      ],
-      "starredAt": "2026-11-02T23:00:05Z",
-      "links": [
-        {
-          "label": "homepage",
-          "url": "https://docs.nvidia.com/skills/scanning-agent-skills"
-        }
-      ],
-      "oneLiner": "Security scanner for agent skills",
-      "what": "Scans skills (Claude Code, Codex, MCP) for prompt injection, data exfiltration, malicious patterns and supply-chain risk before you install them.",
-      "howTo": [
-        {
-          "type": "code",
-          "lang": "bash",
-          "value": "uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git\nskillspector scan ./my-skill/\nskillspector scan ./my-skill/ --no-llm --format json --output report.json"
-        }
-      ],
-      "reachFor": "Before installing a third-party skill.",
-      "categories": [
-        "agent-skills-rules",
-        "cybersecurity"
-      ],
-      "primaryCategory": "agent-skills-rules",
-      "group": {
-        "agent-skills-rules": "Security & skill vetting",
-        "cybersecurity": "AI red teaming and agent security"
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "lemomo-ai/lemo-opuscar",
       "owner": "lemomo-ai",
       "name": "lemo-opuscar",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "lang": "JavaScript",
-      "stars": 29654,
+      "stars": 30008,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1462,12 +1414,60 @@
       "hasNotes": true
     },
     {
+      "slug": "NVIDIA/SkillSpector",
+      "owner": "NVIDIA",
+      "name": "SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "lang": "Python",
+      "stars": 29786,
+      "topics": [
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-security",
+        "claude-code",
+        "mcp",
+        "prompt-injection",
+        "security-scanner",
+        "security-tools",
+        "security-workflow",
+        "supply-chain-security"
+      ],
+      "starredAt": "2026-11-02T23:00:05Z",
+      "links": [
+        {
+          "label": "homepage",
+          "url": "https://docs.nvidia.com/skills/scanning-agent-skills"
+        }
+      ],
+      "oneLiner": "Security scanner for agent skills",
+      "what": "Scans skills (Claude Code, Codex, MCP) for prompt injection, data exfiltration, malicious patterns and supply-chain risk before you install them.",
+      "howTo": [
+        {
+          "type": "code",
+          "lang": "bash",
+          "value": "uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git\nskillspector scan ./my-skill/\nskillspector scan ./my-skill/ --no-llm --format json --output report.json"
+        }
+      ],
+      "reachFor": "Before installing a third-party skill.",
+      "categories": [
+        "agent-skills-rules",
+        "cybersecurity"
+      ],
+      "primaryCategory": "agent-skills-rules",
+      "group": {
+        "agent-skills-rules": "Security & skill vetting",
+        "cybersecurity": "AI red teaming and agent security"
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "google/elephant-goldfish-model",
       "owner": "google",
       "name": "elephant-goldfish-model",
       "url": "https://github.com/google/elephant-goldfish-model",
       "lang": "Python",
-      "stars": 27115,
+      "stars": 27270,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1518,7 +1518,7 @@
       "name": "video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "lang": "TypeScript",
-      "stars": 27029,
+      "stars": 27254,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1569,7 +1569,7 @@
       "name": "brag",
       "url": "https://github.com/latent-spaces/brag",
       "lang": "Python",
-      "stars": 24179,
+      "stars": 24281,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -1612,7 +1612,7 @@
       "name": "notebooklm-py",
       "url": "https://github.com/teng-lin/notebooklm-py",
       "lang": "Python",
-      "stars": 20587,
+      "stars": 20596,
       "topics": [
         "agentic-skill",
         "claude-skills",
@@ -1658,7 +1658,7 @@
       "name": "gsap-skills",
       "url": "https://github.com/greensock/gsap-skills",
       "lang": null,
-      "stars": 19941,
+      "stars": 19992,
       "topics": [],
       "starredAt": "2026-11-11T12:42:25Z",
       "links": [],
@@ -1691,7 +1691,7 @@
       "name": "openmotion",
       "url": "https://github.com/nexu-io/openmotion",
       "lang": "TypeScript",
-      "stars": 19879,
+      "stars": 19970,
       "topics": [
         "agent-skills",
         "ai",
@@ -1748,7 +1748,7 @@
       "name": "rea-video",
       "url": "https://github.com/JuneYaooo/rea-video",
       "lang": "Python",
-      "stars": 19034,
+      "stars": 19350,
       "topics": [
         "agent-skills",
         "ai-video",
@@ -1803,7 +1803,7 @@
       "name": "ai-design-skills",
       "url": "https://github.com/elayadesign/ai-design-skills",
       "lang": "Python",
-      "stars": 17630,
+      "stars": 17672,
       "topics": [],
       "starredAt": "2026-10-29T01:12:12Z",
       "links": [],
@@ -1829,69 +1829,12 @@
       "hasNotes": true
     },
     {
-      "slug": "erkamyaman/rust-anything",
-      "owner": "erkamyaman",
-      "name": "rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "lang": "Rust",
-      "stars": 16672,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rea",
-        "rewrite",
-        "rust",
-        "typescript"
-      ],
-      "starredAt": "2026-11-18T14:07:49Z",
-      "links": [
-        {
-          "label": "homepage",
-          "url": "https://www.npmjs.com/package/rust-anything"
-        }
-      ],
-      "oneLiner": "Port an app to Rust piece by piece, checked against recorded behavior",
-      "what": "Ports an app (Node/TypeScript, Python, C, Go, Ruby, Java) to Rust one piece at a time: it records what the original does, generates the crate and bridge, has your agent write the Rust, and replays every recorded case before switching that piece on. Can also port only the hot function of a slow command.",
-      "howTo": [
-        {
-          "type": "code",
-          "lang": "bash",
-          "value": "cargo install rust-anything\nrust-anything setup   # registers the MCP server and skill with your agents\nrust-anything go --agent claude -- python3 app.py"
-        }
-      ],
-      "reachFor": "Moving a slow path, or a whole CLI or server, to Rust with a behavior check at each step.",
-      "categories": [
-        "agent-skills-rules",
-        "code-quality-dev-tools"
-      ],
-      "primaryCategory": "agent-skills-rules",
-      "group": {
-        "agent-skills-rules": "Engineering workflow & agent behavior",
-        "code-quality-dev-tools": ""
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "kajisho5/ffmpeg-skill",
       "owner": "kajisho5",
       "name": "ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "lang": "Python",
-      "stars": 16640,
+      "stars": 16963,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1945,12 +1888,69 @@
       "hasNotes": true
     },
     {
+      "slug": "erkamyaman/rust-anything",
+      "owner": "erkamyaman",
+      "name": "rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "lang": "Rust",
+      "stars": 16896,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rea",
+        "rewrite",
+        "rust",
+        "typescript"
+      ],
+      "starredAt": "2026-11-18T14:07:49Z",
+      "links": [
+        {
+          "label": "homepage",
+          "url": "https://www.npmjs.com/package/rust-anything"
+        }
+      ],
+      "oneLiner": "Port an app to Rust piece by piece, checked against recorded behavior",
+      "what": "Ports an app (Node/TypeScript, Python, C, Go, Ruby, Java) to Rust one piece at a time: it records what the original does, generates the crate and bridge, has your agent write the Rust, and replays every recorded case before switching that piece on. Can also port only the hot function of a slow command.",
+      "howTo": [
+        {
+          "type": "code",
+          "lang": "bash",
+          "value": "cargo install rust-anything\nrust-anything setup   # registers the MCP server and skill with your agents\nrust-anything go --agent claude -- python3 app.py"
+        }
+      ],
+      "reachFor": "Moving a slow path, or a whole CLI or server, to Rust with a behavior check at each step.",
+      "categories": [
+        "agent-skills-rules",
+        "code-quality-dev-tools"
+      ],
+      "primaryCategory": "agent-skills-rules",
+      "group": {
+        "agent-skills-rules": "Engineering workflow & agent behavior",
+        "code-quality-dev-tools": ""
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
       "owner": "YouMind-OpenLab",
       "name": "awesome-nano-banana-pro-prompts",
       "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
       "lang": "TypeScript",
-      "stars": 14045,
+      "stars": 14056,
       "topics": [
         "ai-image-generation",
         "ai-prompts",
@@ -1997,7 +1997,7 @@
       "name": "instagram-agent-skill",
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "lang": "Python",
-      "stars": 13276,
+      "stars": 13421,
       "topics": [],
       "starredAt": "2026-11-19T00:39:33Z",
       "links": [],
@@ -2028,7 +2028,7 @@
       "name": "modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "lang": "TypeScript",
-      "stars": 12939,
+      "stars": 12970,
       "topics": [],
       "starredAt": "2026-11-18T23:27:55Z",
       "links": [
@@ -2064,7 +2064,7 @@
       "name": "replica-skill",
       "url": "https://github.com/Jakeschincariol/replica-skill",
       "lang": "Python",
-      "stars": 12204,
+      "stars": 12345,
       "topics": [
         "agent",
         "agent-skills",
@@ -2108,7 +2108,7 @@
       "name": "visual-explainer",
       "url": "https://github.com/nicobailon/visual-explainer",
       "lang": "JavaScript",
-      "stars": 11743,
+      "stars": 11764,
       "topics": [],
       "starredAt": "2026-08-17T02:20:05Z",
       "links": [],
@@ -2139,7 +2139,7 @@
       "name": "anti-slop",
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "lang": "Python",
-      "stars": 11402,
+      "stars": 11468,
       "topics": [
         "accessibility",
         "agent-skills",
@@ -2186,7 +2186,7 @@
       "name": "youtube-agent-skill",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
       "lang": "Python",
-      "stars": 10026,
+      "stars": 10183,
       "topics": [],
       "starredAt": "2026-11-08T05:08:58Z",
       "links": [],
@@ -2217,7 +2217,7 @@
       "name": "logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill",
       "lang": "HTML",
-      "stars": 9275,
+      "stars": 9378,
       "topics": [
         "agent-skills",
         "branding",
@@ -2257,7 +2257,7 @@
       "name": "skills",
       "url": "https://github.com/trailofbits/skills",
       "lang": "Python",
-      "stars": 8817,
+      "stars": 8911,
       "topics": [
         "agent-skills"
       ],
@@ -2285,49 +2285,12 @@
       "hasNotes": true
     },
     {
-      "slug": "anthropics/defending-code-reference-harness",
-      "owner": "anthropics",
-      "name": "defending-code-reference-harness",
-      "url": "https://github.com/anthropics/defending-code-reference-harness",
-      "lang": "Python",
-      "stars": 8062,
-      "topics": [
-        "security"
-      ],
-      "starredAt": "2026-11-13T04:00:11Z",
-      "links": [
-        {
-          "label": "homepage",
-          "url": "https://claude.com/blog/using-llms-to-secure-source-code"
-        }
-      ],
-      "oneLiner": "Anthropic's autonomous vuln discovery harness",
-      "what": "Anthropic's reference implementation for autonomous vulnerability discovery and remediation: threat modeling, scanning, triage and patching skills plus a harness you adapt via /customize.",
-      "howTo": [
-        {
-          "type": "text",
-          "value": "1. <code>git clone https://github.com/anthropics/defending-code-reference-harness</code> and run <code>claude</code> inside it.\n  2. Follow the README walkthrough, then use /customize to add a <code>targets/<your-service>/</code> config."
-        }
-      ],
-      "reachFor": "Building an internal automated security scanning pipeline.",
-      "categories": [
-        "agent-skills-rules",
-        "cybersecurity"
-      ],
-      "primaryCategory": "agent-skills-rules",
-      "group": {
-        "agent-skills-rules": "Security & skill vetting",
-        "cybersecurity": "Code scanning and AppSec review"
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "arjun988/blender-skills",
       "owner": "arjun988",
       "name": "blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "lang": "TypeScript",
-      "stars": 7698,
+      "stars": 8070,
       "topics": [
         "3d-models",
         "agent",
@@ -2370,12 +2333,49 @@
       "hasNotes": true
     },
     {
+      "slug": "anthropics/defending-code-reference-harness",
+      "owner": "anthropics",
+      "name": "defending-code-reference-harness",
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
+      "lang": "Python",
+      "stars": 8069,
+      "topics": [
+        "security"
+      ],
+      "starredAt": "2026-11-13T04:00:11Z",
+      "links": [
+        {
+          "label": "homepage",
+          "url": "https://claude.com/blog/using-llms-to-secure-source-code"
+        }
+      ],
+      "oneLiner": "Anthropic's autonomous vuln discovery harness",
+      "what": "Anthropic's reference implementation for autonomous vulnerability discovery and remediation: threat modeling, scanning, triage and patching skills plus a harness you adapt via /customize.",
+      "howTo": [
+        {
+          "type": "text",
+          "value": "1. <code>git clone https://github.com/anthropics/defending-code-reference-harness</code> and run <code>claude</code> inside it.\n  2. Follow the README walkthrough, then use /customize to add a <code>targets/<your-service>/</code> config."
+        }
+      ],
+      "reachFor": "Building an internal automated security scanning pipeline.",
+      "categories": [
+        "agent-skills-rules",
+        "cybersecurity"
+      ],
+      "primaryCategory": "agent-skills-rules",
+      "group": {
+        "agent-skills-rules": "Security & skill vetting",
+        "cybersecurity": "Code scanning and AppSec review"
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "mromidev/claude-animated-shorts",
       "owner": "mromidev",
       "name": "claude-animated-shorts",
       "url": "https://github.com/mromidev/claude-animated-shorts",
       "lang": "TypeScript",
-      "stars": 6979,
+      "stars": 7048,
       "topics": [],
       "starredAt": "2026-11-16T08:00:43Z",
       "links": [],
@@ -2405,7 +2405,7 @@
       "name": "transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "lang": "HTML",
-      "stars": 6874,
+      "stars": 6889,
       "topics": [
         "design",
         "motion",
@@ -2450,7 +2450,7 @@
       "name": "skills",
       "url": "https://github.com/browser-act/skills",
       "lang": "Python",
-      "stars": 6517,
+      "stars": 6454,
       "topics": [
         "agent-infrastructure",
         "ai-agents",
@@ -2506,7 +2506,7 @@
       "name": "scroll-craft",
       "url": "https://github.com/nateherkai/scroll-craft",
       "lang": "JavaScript",
-      "stars": 6384,
+      "stars": 6435,
       "topics": [
         "accessibility",
         "agent-skills",
@@ -2553,7 +2553,7 @@
       "name": "raea",
       "url": "https://github.com/shinyobjectz/raea",
       "lang": "TypeScript",
-      "stars": 6344,
+      "stars": 6366,
       "topics": [
         "3d",
         "agent-skills",
@@ -2609,7 +2609,7 @@
       "name": "Agentic-Bug-Hunter",
       "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
       "lang": "Python",
-      "stars": 6307,
+      "stars": 6322,
       "topics": [
         "agentic-ai",
         "ai-security",
@@ -2666,7 +2666,7 @@
       "name": "teardown",
       "url": "https://github.com/elvarofficial/teardown",
       "lang": "JavaScript",
-      "stars": 5139,
+      "stars": 5176,
       "topics": [],
       "starredAt": "2026-11-15T13:04:07Z",
       "links": [],
@@ -2697,7 +2697,7 @@
       "name": "SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "lang": "Python",
-      "stars": 4970,
+      "stars": 5005,
       "topics": [
         "agent-evaluation",
         "agent-plugins",
@@ -2709,9 +2709,9 @@
         "ci-templates",
         "claude-code",
         "codex",
-        "evaluate",
         "evaluation",
         "github-actions",
+        "harbor-framework",
         "harness",
         "plugin",
         "plugin-evaluation",
@@ -2754,7 +2754,7 @@
       "name": "skills",
       "url": "https://github.com/benjitaylor/skills",
       "lang": "TypeScript",
-      "stars": 4710,
+      "stars": 4722,
       "topics": [],
       "starredAt": "2026-11-11T12:40:14Z",
       "links": [],
@@ -2783,7 +2783,7 @@
       "name": "motion-design-skill",
       "url": "https://github.com/LottieFiles/motion-design-skill",
       "lang": null,
-      "stars": 4531,
+      "stars": 4595,
       "topics": [
         "agent-skills",
         "animation",
@@ -2822,7 +2822,7 @@
       "name": "skills",
       "url": "https://github.com/expo/skills",
       "lang": "Python",
-      "stars": 4408,
+      "stars": 4411,
       "topics": [],
       "starredAt": "2026-10-12T00:49:10Z",
       "links": [],
@@ -2853,7 +2853,7 @@
       "name": "reanimate",
       "url": "https://github.com/NiazMorshed2007/reanimate",
       "lang": "JavaScript",
-      "stars": 3879,
+      "stars": 3960,
       "topics": [
         "agent-skills",
         "animation",
@@ -2892,7 +2892,7 @@
       "name": "bang-motion",
       "url": "https://github.com/bangtutorial/bang-motion",
       "lang": "HTML",
-      "stars": 3763,
+      "stars": 3791,
       "topics": [],
       "starredAt": "2026-11-15T23:38:10Z",
       "links": [],
@@ -2923,7 +2923,7 @@
       "name": "huashu-motion",
       "url": "https://github.com/alchaincyf/huashu-motion",
       "lang": "JavaScript",
-      "stars": 3675,
+      "stars": 3713,
       "topics": [
         "agent-skills",
         "animation",
@@ -2968,7 +2968,7 @@
       "name": "Claude-OSINT",
       "url": "https://github.com/elementalsouls/Claude-OSINT",
       "lang": "Python",
-      "stars": 3293,
+      "stars": 3298,
       "topics": [
         "agentskills",
         "claude",
@@ -3005,7 +3005,7 @@
       "name": "stack-diagram",
       "url": "https://github.com/caru-ini/stack-diagram",
       "lang": "TypeScript",
-      "stars": 3263,
+      "stars": 3288,
       "topics": [
         "agent-skills",
         "architecture-diagram",
@@ -3050,7 +3050,7 @@
       "name": "claude-skill",
       "url": "https://github.com/Motionsites-AI/claude-skill",
       "lang": "Python",
-      "stars": 3183,
+      "stars": 3245,
       "topics": [],
       "starredAt": "2026-11-09T16:16:36Z",
       "links": [
@@ -3086,7 +3086,7 @@
       "name": "animate",
       "url": "https://github.com/cth9191/animate",
       "lang": "JavaScript",
-      "stars": 2966,
+      "stars": 2985,
       "topics": [
         "animation",
         "canvas",
@@ -3128,7 +3128,7 @@
       "name": "skill-scanner",
       "url": "https://github.com/cisco-ai-defense/skill-scanner",
       "lang": "Python",
-      "stars": 2836,
+      "stars": 2845,
       "topics": [
         "agent",
         "agent-skills",
@@ -3168,7 +3168,7 @@
       "name": "dream-loop",
       "url": "https://github.com/achimala/dream-loop",
       "lang": "JavaScript",
-      "stars": 2791,
+      "stars": 2807,
       "topics": [],
       "starredAt": "2026-11-09T13:38:24Z",
       "links": [],
@@ -3199,7 +3199,7 @@
       "name": "bama",
       "url": "https://github.com/daveebbelaar/bama",
       "lang": "Swift",
-      "stars": 2275,
+      "stars": 2280,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -3244,7 +3244,7 @@
       "name": "motionmaxxing",
       "url": "https://github.com/Tejashmakwana/motionmaxxing",
       "lang": "JavaScript",
-      "stars": 2232,
+      "stars": 2252,
       "topics": [
         "agent-skills",
         "ai",
@@ -3284,7 +3284,7 @@
       "name": "cc-safety-net",
       "url": "https://github.com/kenryu42/cc-safety-net",
       "lang": "TypeScript",
-      "stars": 2231,
+      "stars": 2236,
       "topics": [
         "ai-agents",
         "ai-safety",
@@ -3341,7 +3341,7 @@
       "name": "3dviz-pro-max",
       "url": "https://github.com/viettranx/3dviz-pro-max",
       "lang": "JavaScript",
-      "stars": 1757,
+      "stars": 1776,
       "topics": [
         "3d",
         "agent-skill",
@@ -3452,7 +3452,7 @@
       "name": "ghost-editor",
       "url": "https://github.com/kurbaitaev/ghost-editor",
       "lang": "Python",
-      "stars": 1354,
+      "stars": 1385,
       "topics": [
         "agent-skills",
         "ai-video-editor",
@@ -3508,7 +3508,7 @@
       "name": "Threejs-Awesome-Graphics-Agent-Skills",
       "url": "https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills",
       "lang": "JavaScript",
-      "stars": 1110,
+      "stars": 1118,
       "topics": [],
       "starredAt": "2026-11-11T12:47:23Z",
       "links": [],
@@ -3539,7 +3539,7 @@
       "name": "rossark-motion-skill",
       "url": "https://github.com/rossark0/rossark-motion-skill",
       "lang": "Swift",
-      "stars": 1046,
+      "stars": 1051,
       "topics": [],
       "starredAt": "2026-11-09T15:36:03Z",
       "links": [],
@@ -3570,7 +3570,7 @@
       "name": "claude-shorts",
       "url": "https://github.com/AgriciDaniel/claude-shorts",
       "lang": "Python",
-      "stars": 828,
+      "stars": 851,
       "topics": [
         "ai",
         "ai-content",
@@ -3613,7 +3613,7 @@
       "name": "grim-prompter",
       "url": "https://github.com/jmanico/grim-prompter",
       "lang": null,
-      "stars": 739,
+      "stars": 743,
       "topics": [
         "ai-agents",
         "appsec",
@@ -3656,7 +3656,7 @@
       "name": "claude-drawing-skill",
       "url": "https://github.com/cloveric/claude-drawing-skill",
       "lang": "Python",
-      "stars": 669,
+      "stars": 675,
       "topics": [
         "agent-skills",
         "anime",
@@ -3710,7 +3710,7 @@
       "name": "bug-hunter",
       "url": "https://github.com/codexstar69/bug-hunter",
       "lang": "JavaScript",
-      "stars": 627,
+      "stars": 629,
       "topics": [
         "adversarial-ai",
         "ai-code-review",
@@ -3761,7 +3761,7 @@
       "name": "take-one",
       "url": "https://github.com/talsiach/take-one",
       "lang": "HTML",
-      "stars": 555,
+      "stars": 556,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -3805,7 +3805,7 @@
       "name": "claude-code-owasp",
       "url": "https://github.com/agamm/claude-code-owasp",
       "lang": "JavaScript",
-      "stars": 513,
+      "stars": 515,
       "topics": [
         "ai-security",
         "appsec",
@@ -3847,7 +3847,7 @@
       "name": "skills",
       "url": "https://github.com/ghostsecurity/skills",
       "lang": "Python",
-      "stars": 480,
+      "stars": 481,
       "topics": [
         "agent-skills",
         "agents",
@@ -3928,7 +3928,7 @@
       "name": "vbsec",
       "url": "https://github.com/tanviet12/vbsec",
       "lang": "Python",
-      "stars": 375,
+      "stars": 377,
       "topics": [
         "agent-skills",
         "ai-code-review",
@@ -4021,7 +4021,7 @@
       "name": "motionforge",
       "url": "https://github.com/aykutucesai/motionforge",
       "lang": "HTML",
-      "stars": 309,
+      "stars": 312,
       "topics": [],
       "starredAt": "2026-11-22T15:50:47Z",
       "links": [],
@@ -4052,7 +4052,7 @@
       "name": "gpt-image-skill",
       "url": "https://github.com/GENEXIS-AI/gpt-image-skill",
       "lang": "JavaScript",
-      "stars": 196,
+      "stars": 197,
       "topics": [
         "agent-skills",
         "chatgpt",
@@ -4209,7 +4209,7 @@
       "name": "hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "lang": "Python",
-      "stars": 272059,
+      "stars": 272897,
       "topics": [
         "ai",
         "ai-agent",
@@ -4257,7 +4257,7 @@
       "name": "orca",
       "url": "https://github.com/stablyai/orca",
       "lang": "TypeScript",
-      "stars": 182192,
+      "stars": 185696,
       "topics": [
         "agent-ide",
         "ai-agents",
@@ -4316,7 +4316,7 @@
       "name": "awesome-llm-apps",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "lang": "Python",
-      "stars": 148069,
+      "stars": 148173,
       "topics": [
         "agents",
         "llms",
@@ -4351,7 +4351,7 @@
       "name": "paperclip",
       "url": "https://github.com/paperclipai/paperclip",
       "lang": "TypeScript",
-      "stars": 121822,
+      "stars": 122145,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -4410,7 +4410,7 @@
       "name": "career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
       "lang": "JavaScript",
-      "stars": 88412,
+      "stars": 88734,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -4465,7 +4465,7 @@
       "name": "ruflo",
       "url": "https://github.com/ruvnet/ruflo",
       "lang": "TypeScript",
-      "stars": 84302,
+      "stars": 84408,
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -4524,7 +4524,7 @@
       "name": "ai-job-search",
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "lang": "Python",
-      "stars": 75929,
+      "stars": 76134,
       "topics": [
         "ai",
         "ai-agents",
@@ -4565,7 +4565,7 @@
       "name": "cline",
       "url": "https://github.com/cline/cline",
       "lang": "TypeScript",
-      "stars": 72247,
+      "stars": 72196,
       "topics": [],
       "starredAt": "2025-01-25T01:44:03Z",
       "links": [
@@ -4598,7 +4598,7 @@
       "name": "oh-my-openagent",
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
       "lang": "TypeScript",
-      "stars": 71515,
+      "stars": 71529,
       "topics": [
         "ai",
         "ai-agents",
@@ -4652,7 +4652,7 @@
       "name": "DeepTutor",
       "url": "https://github.com/HKUDS/DeepTutor",
       "lang": "Python",
-      "stars": 67398,
+      "stars": 67634,
       "topics": [
         "ai-agents",
         "ai-tutor",
@@ -4706,7 +4706,7 @@
       "name": "CLIProxyAPI",
       "url": "https://github.com/router-for-me/CLIProxyAPI",
       "lang": "Go",
-      "stars": 60663,
+      "stars": 60723,
       "topics": [
         "antigravity",
         "claude",
@@ -4750,7 +4750,7 @@
       "name": "multica",
       "url": "https://github.com/multica-ai/multica",
       "lang": "Go",
-      "stars": 60430,
+      "stars": 60558,
       "topics": [],
       "starredAt": "2026-11-16T01:45:01Z",
       "links": [
@@ -4792,7 +4792,7 @@
       "name": "herdr",
       "url": "https://github.com/herdrdev/herdr",
       "lang": "Rust",
-      "stars": 55443,
+      "stars": 55555,
       "topics": [
         "agent",
         "agent-orchestration",
@@ -4845,7 +4845,7 @@
       "name": "oh-my-claudecode",
       "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
       "lang": "TypeScript",
-      "stars": 41353,
+      "stars": 41364,
       "topics": [
         "agentic-coding",
         "ai-agents",
@@ -4898,7 +4898,7 @@
       "name": "laya",
       "url": "https://github.com/NandhaKishorM/laya",
       "lang": "Python",
-      "stars": 36349,
+      "stars": 36371,
       "topics": [
         "calibration",
         "classification",
@@ -4951,7 +4951,7 @@
       "name": "openclaude",
       "url": "https://github.com/Twigpine/openclaude",
       "lang": "TypeScript",
-      "stars": 34784,
+      "stars": 34808,
       "topics": [
         "ai",
         "ai-agent",
@@ -4995,7 +4995,7 @@
       "name": "oh-my-codex",
       "url": "https://github.com/Yeachan-Heo/oh-my-codex",
       "lang": "TypeScript",
-      "stars": 33928,
+      "stars": 33942,
       "topics": [],
       "starredAt": "2026-04-09T15:25:09Z",
       "links": [
@@ -5029,7 +5029,7 @@
       "name": "OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
       "lang": "TypeScript",
-      "stars": 32306,
+      "stars": 32433,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -5075,7 +5075,7 @@
       "name": "mastra",
       "url": "https://github.com/mastra-ai/mastra",
       "lang": "TypeScript",
-      "stars": 30184,
+      "stars": 30205,
       "topics": [
         "agents",
         "ai",
@@ -5127,7 +5127,7 @@
       "name": "cmux",
       "url": "https://github.com/manaflow-ai/cmux",
       "lang": "Swift",
-      "stars": 29180,
+      "stars": 29197,
       "topics": [
         "amp",
         "claude-code",
@@ -5233,7 +5233,7 @@
       "name": "12-factor-agents",
       "url": "https://github.com/humanlayer/12-factor-agents",
       "lang": "TypeScript",
-      "stars": 27698,
+      "stars": 27713,
       "topics": [
         "12-factor",
         "12-factor-agents",
@@ -5265,54 +5265,12 @@
       "hasNotes": true
     },
     {
-      "slug": "nightly-labs/openbot",
-      "owner": "nightly-labs",
-      "name": "openbot",
-      "url": "https://github.com/nightly-labs/openbot",
-      "lang": "TypeScript",
-      "stars": 16865,
-      "topics": [
-        "ai-agents",
-        "bun",
-        "codex",
-        "electron",
-        "local-first",
-        "macos",
-        "solidjs",
-        "typescript"
-      ],
-      "starredAt": "2026-11-18T03:31:07Z",
-      "links": [
-        {
-          "label": "site",
-          "url": "https://openbot.run/"
-        }
-      ],
-      "oneLiner": "Local-first desktop for persistent agent teammates",
-      "what": "A local-first desktop workspace for persistent agents backed by Codex, Claude, Grok, OpenCode, Gemini, Cursor and others. Task queues, file sharing, embedded browser and agent-to-agent messaging.",
-      "howTo": [
-        {
-          "type": "text",
-          "value": "download the DMG from GitHub Releases (or run the server/Docker install from the README), then create an agent from a prompt and assign it an engine."
-        }
-      ],
-      "reachFor": "you want long-lived agents with queues on your own machine.",
-      "categories": [
-        "coding-agents-harnesses"
-      ],
-      "primaryCategory": "coding-agents-harnesses",
-      "group": {
-        "coding-agents-harnesses": ""
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "elie222/rakazo",
       "owner": "elie222",
       "name": "rakazo",
       "url": "https://github.com/elie222/rakazo",
       "lang": "TypeScript",
-      "stars": 11852,
+      "stars": 11919,
       "topics": [
         "ai-agents",
         "ai-assistant",
@@ -5366,7 +5324,7 @@
       "name": "munder-difflin",
       "url": "https://github.com/HarnessMD/munder-difflin",
       "lang": "JavaScript",
-      "stars": 10618,
+      "stars": 10636,
       "topics": [
         "agent-harness",
         "agent-orchestration",
@@ -5420,7 +5378,7 @@
       "name": "Ghostex",
       "url": "https://github.com/maddada/Ghostex",
       "lang": "Rust",
-      "stars": 1879,
+      "stars": 1883,
       "topics": [],
       "starredAt": "2026-10-31T01:41:14Z",
       "links": [
@@ -5537,7 +5495,7 @@
       "name": "firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "lang": "TypeScript",
-      "stars": 220264,
+      "stars": 220691,
       "topics": [
         "ai",
         "ai-agents",
@@ -5596,7 +5554,7 @@
       "name": "yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "lang": "Python",
-      "stars": 215452,
+      "stars": 215785,
       "topics": [
         "cli",
         "downloader",
@@ -5633,7 +5591,7 @@
       "name": "browser-use",
       "url": "https://github.com/browser-use/browser-use",
       "lang": "Python",
-      "stars": 123450,
+      "stars": 123595,
       "topics": [
         "ai-agents",
         "ai-tools",
@@ -5695,7 +5653,7 @@
       "name": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "lang": "Python",
-      "stars": 120242,
+      "stars": 120607,
       "topics": [
         "agent-infrastructure",
         "ai-agent",
@@ -5741,7 +5699,7 @@
       "name": "Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
       "lang": "Python",
-      "stars": 109398,
+      "stars": 109524,
       "topics": [
         "ai",
         "ai-scraping",
@@ -5801,7 +5759,7 @@
       "name": "gods-eye-view",
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "lang": "JavaScript",
-      "stars": 69306,
+      "stars": 69410,
       "topics": [
         "3d-globe",
         "cesium",
@@ -5850,7 +5808,7 @@
       "name": "chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "lang": "TypeScript",
-      "stars": 63613,
+      "stars": 63728,
       "topics": [
         "browser",
         "chrome",
@@ -5899,7 +5857,7 @@
       "name": "agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
       "lang": "Rust",
-      "stars": 56266,
+      "stars": 56336,
       "topics": [],
       "starredAt": "2026-10-28T11:56:06Z",
       "links": [
@@ -5933,7 +5891,7 @@
       "name": "obscura",
       "url": "https://github.com/h4ckf0r0day/obscura",
       "lang": "Rust",
-      "stars": 41280,
+      "stars": 41459,
       "topics": [
         "antidetect",
         "antidetect-browser",
@@ -5981,7 +5939,7 @@
       "name": "CloakBrowser",
       "url": "https://github.com/CloakHQ/CloakBrowser",
       "lang": "Python",
-      "stars": 35867,
+      "stars": 35896,
       "topics": [
         "ai-agents",
         "anti-detect",
@@ -6040,7 +5998,7 @@
       "name": "open-seo",
       "url": "https://github.com/every-app/open-seo",
       "lang": "TypeScript",
-      "stars": 30609,
+      "stars": 30717,
       "topics": [
         "backlink-analysis",
         "google-search-console-mcp",
@@ -6092,7 +6050,7 @@
       "name": "ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "lang": "JavaScript",
-      "stars": 27861,
+      "stars": 28049,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -6131,12 +6089,53 @@
       "hasNotes": true
     },
     {
+      "slug": "apify/apify-mcp-server",
+      "owner": "apify",
+      "name": "apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "lang": "TypeScript",
+      "stars": 20988,
+      "topics": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp-server"
+      ],
+      "starredAt": "2026-10-12T00:38:55Z",
+      "links": [
+        {
+          "label": "mcp.apify.com",
+          "url": "https://mcp.apify.com"
+        }
+      ],
+      "oneLiner": "MCP server exposing thousands of Apify scrapers",
+      "what": "MCP server that gives agents access to Apify Actors: ready-made scrapers for social media, Google Maps, search engines, e-commerce and more. Needs an Apify account.",
+      "howTo": [
+        {
+          "type": "code",
+          "lang": "bash",
+          "value": "claude mcp add apify \"https://mcp.apify.com\" -t http"
+        }
+      ],
+      "reachFor": "you want a ready scraper for a big platform instead of writing one.",
+      "categories": [
+        "scraping-browser-osint",
+        "mcp-servers"
+      ],
+      "primaryCategory": "scraping-browser-osint",
+      "group": {
+        "scraping-browser-osint": "Scraping & data extraction",
+        "mcp-servers": "Integrations, automation & infra"
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "mikf/gallery-dl",
       "owner": "mikf",
       "name": "gallery-dl",
       "url": "https://github.com/mikf/gallery-dl",
       "lang": "Python",
-      "stars": 20886,
+      "stars": 20902,
       "topics": [
         "danbooru",
         "deviantart",
@@ -6175,53 +6174,12 @@
       "hasNotes": true
     },
     {
-      "slug": "apify/apify-mcp-server",
-      "owner": "apify",
-      "name": "apify-mcp-server",
-      "url": "https://github.com/apify/apify-mcp-server",
-      "lang": "TypeScript",
-      "stars": 20760,
-      "topics": [
-        "agents",
-        "ai",
-        "mcp",
-        "mcp-server"
-      ],
-      "starredAt": "2026-10-12T00:38:55Z",
-      "links": [
-        {
-          "label": "mcp.apify.com",
-          "url": "https://mcp.apify.com"
-        }
-      ],
-      "oneLiner": "MCP server exposing thousands of Apify scrapers",
-      "what": "MCP server that gives agents access to Apify Actors: ready-made scrapers for social media, Google Maps, search engines, e-commerce and more. Needs an Apify account.",
-      "howTo": [
-        {
-          "type": "code",
-          "lang": "bash",
-          "value": "claude mcp add apify \"https://mcp.apify.com\" -t http"
-        }
-      ],
-      "reachFor": "you want a ready scraper for a big platform instead of writing one.",
-      "categories": [
-        "scraping-browser-osint",
-        "mcp-servers"
-      ],
-      "primaryCategory": "scraping-browser-osint",
-      "group": {
-        "scraping-browser-osint": "Scraping & data extraction",
-        "mcp-servers": "Integrations, automation & infra"
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "getmaxun/maxun",
       "owner": "getmaxun",
       "name": "maxun",
       "url": "https://github.com/getmaxun/maxun",
       "lang": "TypeScript",
-      "stars": 18650,
+      "stars": 18653,
       "topics": [
         "agents",
         "api",
@@ -6307,7 +6265,7 @@
       "name": "twint",
       "url": "https://github.com/twintproject/twint",
       "lang": "Python",
-      "stars": 16410,
+      "stars": 16412,
       "topics": [
         "elasticsearch",
         "kibana",
@@ -6350,7 +6308,7 @@
       "name": "playwright-cli",
       "url": "https://github.com/microsoft/playwright-cli",
       "lang": "TypeScript",
-      "stars": 16022,
+      "stars": 16041,
       "topics": [
         "playwright"
       ],
@@ -6386,7 +6344,7 @@
       "name": "holehe",
       "url": "https://github.com/megadose/holehe",
       "lang": "Python",
-      "stars": 16007,
+      "stars": 16026,
       "topics": [
         "ebay",
         "email",
@@ -6433,7 +6391,7 @@
       "name": "instagrapi",
       "url": "https://github.com/subzeroid/instagrapi",
       "lang": "Python",
-      "stars": 7269,
+      "stars": 7275,
       "topics": [
         "instabot",
         "instagram",
@@ -6493,7 +6451,7 @@
       "name": "reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "lang": "Python",
-      "stars": 5570,
+      "stars": 5600,
       "topics": [],
       "starredAt": "2026-10-17T02:31:39Z",
       "links": [
@@ -6529,7 +6487,7 @@
       "name": "zotero-scihub",
       "url": "https://github.com/ethanwillis/zotero-scihub",
       "lang": "TypeScript",
-      "stars": 4219,
+      "stars": 4224,
       "topics": [
         "openscience",
         "scihub",
@@ -6561,7 +6519,7 @@
       "name": "OpenOSINT",
       "url": "https://github.com/OpenOSINT/OpenOSINT",
       "lang": "Python",
-      "stars": 2096,
+      "stars": 2098,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -6653,7 +6611,7 @@
       "name": "context7",
       "url": "https://github.com/upstash/context7",
       "lang": "TypeScript",
-      "stars": 66392,
+      "stars": 66462,
       "topics": [
         "llm",
         "mcp",
@@ -6692,7 +6650,7 @@
       "name": "codebase-memory-mcp",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "lang": "C",
-      "stars": 50010,
+      "stars": 50048,
       "topics": [
         "aider",
         "ast",
@@ -6747,7 +6705,7 @@
       "name": "mcp-for-blender",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "lang": "Python",
-      "stars": 38971,
+      "stars": 39236,
       "topics": [
         "3d-modeling",
         "ai",
@@ -6795,7 +6753,7 @@
       "name": "github-mcp-server",
       "url": "https://github.com/github/github-mcp-server",
       "lang": "Go",
-      "stars": 35269,
+      "stars": 35300,
       "topics": [
         "github",
         "mcp",
@@ -6828,7 +6786,7 @@
       "name": "serena",
       "url": "https://github.com/oraios/serena",
       "lang": "Python",
-      "stars": 32231,
+      "stars": 32271,
       "topics": [
         "agent",
         "ai",
@@ -6878,7 +6836,7 @@
       "name": "composio",
       "url": "https://github.com/ComposioHQ/composio",
       "lang": "TypeScript",
-      "stars": 31598,
+      "stars": 31606,
       "topics": [
         "agentic-ai",
         "agents",
@@ -6934,7 +6892,7 @@
       "name": "n8n-mcp",
       "url": "https://github.com/czlonkowski/n8n-mcp",
       "lang": "TypeScript",
-      "stars": 23386,
+      "stars": 23404,
       "topics": [
         "mcp",
         "mcp-server",
@@ -6977,7 +6935,7 @@
       "name": "Figma-Context-MCP",
       "url": "https://github.com/GLips/Figma-Context-MCP",
       "lang": "TypeScript",
-      "stars": 16440,
+      "stars": 16445,
       "topics": [
         "ai",
         "cursor",
@@ -7021,7 +6979,7 @@
       "name": "bla",
       "url": "https://github.com/qybaihe/bla",
       "lang": "TypeScript",
-      "stars": 8831,
+      "stars": 8887,
       "topics": [
         "adversarial-ai",
         "ai-security",
@@ -7072,12 +7030,51 @@
       "hasNotes": true
     },
     {
+      "slug": "Leonxlnx/earshot",
+      "owner": "Leonxlnx",
+      "name": "earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "lang": "Python",
+      "stars": 7250,
+      "topics": [
+        "ai-agents",
+        "audio",
+        "claude-code",
+        "mcp",
+        "sfx",
+        "sound-design",
+        "sound-effects"
+      ],
+      "starredAt": "2026-11-13T14:23:51Z",
+      "links": [],
+      "oneLiner": "Lets coding agents hear, review and generate audio (CPU-only)",
+      "what": "Gives coding agents audio abilities: listen to and describe sound files, review audio, generate sound. Runs on CPU with two local models (\\~1.1 GB).",
+      "howTo": [
+        {
+          "type": "code",
+          "lang": "bash",
+          "value": "uv tool install \"earshot[mcp] @ git+https://github.com/Leonxlnx/earshot\"\nearshot doctor --fetch\nclaude mcp add earshot --scope user -e EARSHOT_THREADS=3 -- earshot mcp"
+        }
+      ],
+      "reachFor": "working on games/apps with sound and you want the agent to check audio.",
+      "categories": [
+        "mcp-servers",
+        "ai-media-video-voice-image"
+      ],
+      "primaryCategory": "mcp-servers",
+      "group": {
+        "mcp-servers": "Media, security & clients",
+        "ai-media-video-voice-image": "Video & audio apps"
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "grab/cursor-talk-to-figma-mcp",
       "owner": "grab",
       "name": "cursor-talk-to-figma-mcp",
       "url": "https://github.com/grab/cursor-talk-to-figma-mcp",
       "lang": "JavaScript",
-      "stars": 7165,
+      "stars": 7167,
       "topics": [
         "agent",
         "agentic",
@@ -7127,51 +7124,12 @@
       "hasNotes": true
     },
     {
-      "slug": "Leonxlnx/earshot",
-      "owner": "Leonxlnx",
-      "name": "earshot",
-      "url": "https://github.com/Leonxlnx/earshot",
-      "lang": "Python",
-      "stars": 7126,
-      "topics": [
-        "ai-agents",
-        "audio",
-        "claude-code",
-        "mcp",
-        "sfx",
-        "sound-design",
-        "sound-effects"
-      ],
-      "starredAt": "2026-11-13T14:23:51Z",
-      "links": [],
-      "oneLiner": "Lets coding agents hear, review and generate audio (CPU-only)",
-      "what": "Gives coding agents audio abilities: listen to and describe sound files, review audio, generate sound. Runs on CPU with two local models (\\~1.1 GB).",
-      "howTo": [
-        {
-          "type": "code",
-          "lang": "bash",
-          "value": "uv tool install \"earshot[mcp] @ git+https://github.com/Leonxlnx/earshot\"\nearshot doctor --fetch\nclaude mcp add earshot --scope user -e EARSHOT_THREADS=3 -- earshot mcp"
-        }
-      ],
-      "reachFor": "working on games/apps with sound and you want the agent to check audio.",
-      "categories": [
-        "mcp-servers",
-        "ai-media-video-voice-image"
-      ],
-      "primaryCategory": "mcp-servers",
-      "group": {
-        "mcp-servers": "Media, security & clients",
-        "ai-media-video-voice-image": "Video & audio apps"
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "sooperset/mcp-atlassian",
       "owner": "sooperset",
       "name": "mcp-atlassian",
       "url": "https://github.com/sooperset/mcp-atlassian",
       "lang": "Python",
-      "stars": 6206,
+      "stars": 6212,
       "topics": [
         "atlassian",
         "confluence",
@@ -7210,7 +7168,7 @@
       "name": "figma-console-mcp",
       "url": "https://github.com/southleft/figma-console-mcp",
       "lang": "TypeScript",
-      "stars": 3594,
+      "stars": 3607,
       "topics": [
         "ai",
         "design-systems",
@@ -7251,7 +7209,7 @@
       "name": "shadcn-ui-mcp-server",
       "url": "https://github.com/Jpisnice/shadcn-ui-mcp-server",
       "lang": "TypeScript",
-      "stars": 3123,
+      "stars": 3125,
       "topics": [
         "ai",
         "expo",
@@ -7433,7 +7391,7 @@
       "name": "ProxmoxMCP",
       "url": "https://github.com/canvrno/ProxmoxMCP",
       "lang": "Python",
-      "stars": 299,
+      "stars": 298,
       "topics": [],
       "starredAt": "2026-08-03T12:25:06Z",
       "links": [],
@@ -7537,7 +7495,7 @@
       "name": "markitdown",
       "url": "https://github.com/microsoft/markitdown",
       "lang": "Python",
-      "stars": 201792,
+      "stars": 202091,
       "topics": [
         "autogen",
         "autogen-extension",
@@ -7569,62 +7527,12 @@
       "hasNotes": true
     },
     {
-      "slug": "open-webui/open-webui",
-      "owner": "open-webui",
-      "name": "open-webui",
-      "url": "https://github.com/open-webui/open-webui",
-      "lang": "Svelte",
-      "stars": 161052,
-      "topics": [
-        "ai",
-        "llm",
-        "llm-ui",
-        "llm-webui",
-        "llms",
-        "mcp",
-        "ollama",
-        "ollama-webui",
-        "open-webui",
-        "openai",
-        "openapi",
-        "rag",
-        "self-hosted",
-        "ui",
-        "webui"
-      ],
-      "starredAt": "2024-10-07T05:08:56Z",
-      "links": [
-        {
-          "label": "openwebui.com",
-          "url": "https://openwebui.com"
-        }
-      ],
-      "oneLiner": "Self-hosted ChatGPT-style UI for Ollama and OpenAI-compatible APIs",
-      "what": "Self-hosted chat UI that talks to Ollama and any OpenAI-compatible API. Has users, RAG over uploaded docs, tools and model presets.",
-      "howTo": [
-        {
-          "type": "code",
-          "lang": "bash",
-          "value": "pip install open-webui\nopen-webui serve   # then open http://localhost:8080\n# or Docker\ndocker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main"
-        }
-      ],
-      "reachFor": "you want a ChatGPT-like web UI on top of local or self-chosen models.",
-      "categories": [
-        "llm-infra-rag-memory-obs"
-      ],
-      "primaryCategory": "llm-infra-rag-memory-obs",
-      "group": {
-        "llm-infra-rag-memory-obs": "Gateways, UIs & local runtimes"
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "Graphify-Labs/graphify",
       "owner": "Graphify-Labs",
       "name": "graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "lang": "Python",
-      "stars": 160840,
+      "stars": 161322,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -7676,12 +7584,62 @@
       "hasNotes": true
     },
     {
+      "slug": "open-webui/open-webui",
+      "owner": "open-webui",
+      "name": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "lang": "Svelte",
+      "stars": 161152,
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
+      ],
+      "starredAt": "2024-10-07T05:08:56Z",
+      "links": [
+        {
+          "label": "openwebui.com",
+          "url": "https://openwebui.com"
+        }
+      ],
+      "oneLiner": "Self-hosted ChatGPT-style UI for Ollama and OpenAI-compatible APIs",
+      "what": "Self-hosted chat UI that talks to Ollama and any OpenAI-compatible API. Has users, RAG over uploaded docs, tools and model presets.",
+      "howTo": [
+        {
+          "type": "code",
+          "lang": "bash",
+          "value": "pip install open-webui\nopen-webui serve   # then open http://localhost:8080\n# or Docker\ndocker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main"
+        }
+      ],
+      "reachFor": "you want a ChatGPT-like web UI on top of local or self-chosen models.",
+      "categories": [
+        "llm-infra-rag-memory-obs"
+      ],
+      "primaryCategory": "llm-infra-rag-memory-obs",
+      "group": {
+        "llm-infra-rag-memory-obs": "Gateways, UIs & local runtimes"
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "thedotmack/claude-mem",
       "owner": "thedotmack",
       "name": "claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
       "lang": "TypeScript",
-      "stars": 122881,
+      "stars": 123014,
       "topics": [
         "ai",
         "ai-agents",
@@ -7736,7 +7694,7 @@
       "name": "ragflow",
       "url": "https://github.com/infiniflow/ragflow",
       "lang": "Go",
-      "stars": 95539,
+      "stars": 95564,
       "topics": [
         "agent-harness",
         "agent-native-database",
@@ -7787,7 +7745,7 @@
       "name": "OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "lang": "TypeScript",
-      "stars": 94021,
+      "stars": 94268,
       "topics": [
         "a2a",
         "ai-agents",
@@ -7842,7 +7800,7 @@
       "name": "DeepSeek-R1",
       "url": "https://github.com/deepseek-ai/DeepSeek-R1",
       "lang": null,
-      "stars": 92089,
+      "stars": 92087,
       "topics": [],
       "starredAt": "2025-01-25T01:44:12Z",
       "links": [],
@@ -7870,7 +7828,7 @@
       "name": "rtk",
       "url": "https://github.com/rtk-ai/rtk",
       "lang": "Rust",
-      "stars": 89849,
+      "stars": 89988,
       "topics": [
         "agentic-coding",
         "ai-coding",
@@ -7918,7 +7876,7 @@
       "name": "headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
       "lang": "Python",
-      "stars": 82064,
+      "stars": 82119,
       "topics": [
         "agent",
         "ai",
@@ -7973,7 +7931,7 @@
       "name": "mem0",
       "url": "https://github.com/mem0ai/mem0",
       "lang": "Python",
-      "stars": 70479,
+      "stars": 70530,
       "topics": [
         "agentic-memory",
         "agentic-memory-system",
@@ -8022,7 +7980,7 @@
       "name": "litellm",
       "url": "https://github.com/BerriAI/litellm",
       "lang": "Python",
-      "stars": 65100,
+      "stars": 65087,
       "topics": [
         "ai-gateway",
         "anthropic",
@@ -8073,7 +8031,7 @@
       "name": "nanochat",
       "url": "https://github.com/karpathy/nanochat",
       "lang": "Python",
-      "stars": 61306,
+      "stars": 61333,
       "topics": [],
       "starredAt": "2026-05-19T09:49:02Z",
       "links": [],
@@ -8101,7 +8059,7 @@
       "name": "llama_index",
       "url": "https://github.com/run-llama/llama_index",
       "lang": "Python",
-      "stars": 53262,
+      "stars": 53270,
       "topics": [
         "agents",
         "application",
@@ -8146,7 +8104,7 @@
       "name": "LocalAI",
       "url": "https://github.com/mudler/LocalAI",
       "lang": "Go",
-      "stars": 50872,
+      "stars": 50897,
       "topics": [
         "agents",
         "ai",
@@ -8198,7 +8156,7 @@
       "name": "OpenViking",
       "url": "https://github.com/volcengine/OpenViking",
       "lang": "Python",
-      "stars": 43647,
+      "stars": 43697,
       "topics": [
         "agent-context",
         "agent-memory",
@@ -8244,7 +8202,7 @@
       "name": "PageIndex",
       "url": "https://github.com/VectifyAI/PageIndex",
       "lang": "Python",
-      "stars": 41281,
+      "stars": 41331,
       "topics": [
         "agentic-ai",
         "agents",
@@ -8291,7 +8249,7 @@
       "name": "marker",
       "url": "https://github.com/datalab-to/marker",
       "lang": "Python",
-      "stars": 41263,
+      "stars": 41268,
       "topics": [
         "deep-learning",
         "document-conversion",
@@ -8342,7 +8300,7 @@
       "name": "langfuse",
       "url": "https://github.com/langfuse/langfuse",
       "lang": "TypeScript",
-      "stars": 38590,
+      "stars": 38653,
       "topics": [
         "ai-gateway",
         "analytics",
@@ -8397,7 +8355,7 @@
       "name": "cognee",
       "url": "https://github.com/topoteretes/cognee",
       "lang": "Python",
-      "stars": 33997,
+      "stars": 34016,
       "topics": [
         "agent-memory",
         "agent-skills",
@@ -8451,7 +8409,7 @@
       "name": "supermemory",
       "url": "https://github.com/supermemoryai/supermemory",
       "lang": "TypeScript",
-      "stars": 32207,
+      "stars": 32214,
       "topics": [
         "agent-memory",
         "ai-memory",
@@ -8502,7 +8460,7 @@
       "name": "qmd",
       "url": "https://github.com/tobi/qmd",
       "lang": "TypeScript",
-      "stars": 32050,
+      "stars": 32074,
       "topics": [],
       "starredAt": "2026-07-12T06:31:44Z",
       "links": [],
@@ -8533,7 +8491,7 @@
       "name": "repomix",
       "url": "https://github.com/yamadashy/repomix",
       "lang": "TypeScript",
-      "stars": 29902,
+      "stars": 29932,
       "topics": [
         "ai",
         "anthropic",
@@ -8590,7 +8548,7 @@
       "name": "RAG-Anything",
       "url": "https://github.com/HKUDS/RAG-Anything",
       "lang": "Python",
-      "stars": 25669,
+      "stars": 25682,
       "topics": [
         "multi-modal-rag",
         "retrieval-augmented-generation"
@@ -8626,7 +8584,7 @@
       "name": "llm-engineer-toolkit",
       "url": "https://github.com/KalyanKS-NLP/llm-engineer-toolkit",
       "lang": null,
-      "stars": 11223,
+      "stars": 11225,
       "topics": [
         "ai-engineer",
         "generative-ai",
@@ -8657,7 +8615,7 @@
       "name": "treg",
       "url": "https://github.com/superdesigndev/treg",
       "lang": "Python",
-      "stars": 10892,
+      "stars": 10954,
       "topics": [
         "agents",
         "api-keys",
@@ -8703,7 +8661,7 @@
       "name": "latitude-llm",
       "url": "https://github.com/latitude-dev/latitude-llm",
       "lang": "TypeScript",
-      "stars": 4772,
+      "stars": 4771,
       "topics": [
         "agent-monitoring",
         "agent-observability",
@@ -8746,7 +8704,7 @@
       "name": "lean-ctx",
       "url": "https://github.com/yvgude/lean-ctx",
       "lang": "Rust",
-      "stars": 3987,
+      "stars": 3989,
       "topics": [
         "agentic-coding",
         "ai",
@@ -8800,7 +8758,7 @@
       "name": "attu",
       "url": "https://github.com/zilliztech/attu",
       "lang": "Shell",
-      "stars": 3263,
+      "stars": 3264,
       "topics": [
         "attu",
         "milvus",
@@ -8903,7 +8861,7 @@
       "name": "ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
       "lang": "Python",
-      "stars": 151290,
+      "stars": 151463,
       "topics": [
         "ai",
         "comfy",
@@ -8948,7 +8906,7 @@
       "name": "VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "lang": "Python",
-      "stars": 127604,
+      "stars": 128423,
       "topics": [
         "ai",
         "audiobook",
@@ -9006,7 +8964,7 @@
       "name": "hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "lang": "TypeScript",
-      "stars": 103084,
+      "stars": 106434,
       "topics": [
         "agent-skills",
         "ai",
@@ -9061,7 +9019,7 @@
       "name": "OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "lang": "Python",
-      "stars": 87542,
+      "stars": 88550,
       "topics": [
         "agent",
         "agentic-ai",
@@ -9119,7 +9077,7 @@
       "name": "voicebox",
       "url": "https://github.com/jamiepine/voicebox",
       "lang": "Python",
-      "stars": 62817,
+      "stars": 62949,
       "topics": [
         "ai",
         "cuda",
@@ -9166,7 +9124,7 @@
       "name": "VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
       "lang": "Python",
-      "stars": 44101,
+      "stars": 44163,
       "topics": [
         "audio",
         "deeplearning",
@@ -9219,7 +9177,7 @@
       "name": "openscreen",
       "url": "https://github.com/siddharthvaddem/openscreen",
       "lang": "TypeScript",
-      "stars": 40039,
+      "stars": 40045,
       "topics": [
         "electron",
         "open-source",
@@ -9258,7 +9216,7 @@
       "name": "GFPGAN",
       "url": "https://github.com/TencentARC/GFPGAN",
       "lang": "Python",
-      "stars": 37725,
+      "stars": 37729,
       "topics": [
         "deep-learning",
         "face-restoration",
@@ -9301,7 +9259,7 @@
       "name": "hypit",
       "url": "https://github.com/hypit-ai/hypit",
       "lang": "TypeScript",
-      "stars": 33286,
+      "stars": 32958,
       "topics": [
         "agentic-ai",
         "ai",
@@ -9356,7 +9314,7 @@
       "name": "video-use",
       "url": "https://github.com/browser-use/video-use",
       "lang": "Python",
-      "stars": 32345,
+      "stars": 32392,
       "topics": [],
       "starredAt": "2026-04-29T08:13:47Z",
       "links": [
@@ -9394,7 +9352,7 @@
       "name": "GSAP",
       "url": "https://github.com/greensock/GSAP",
       "lang": "JavaScript",
-      "stars": 32245,
+      "stars": 32333,
       "topics": [
         "animation",
         "canvas",
@@ -9442,7 +9400,7 @@
       "name": "autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "lang": "Python",
-      "stars": 24150,
+      "stars": 24248,
       "topics": [
         "ai-agent",
         "ai-video-editor",
@@ -9496,7 +9454,7 @@
       "name": "awesome-opus5-5-videos",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
       "lang": null,
-      "stars": 17807,
+      "stars": 17870,
       "topics": [
         "ai-video",
         "awesome",
@@ -9534,7 +9492,7 @@
       "name": "palmier-pro",
       "url": "https://github.com/palmier-io/palmier-pro",
       "lang": "Swift",
-      "stars": 14855,
+      "stars": 14856,
       "topics": [
         "ai-video",
         "claude",
@@ -9580,7 +9538,7 @@
       "name": "openwhispr",
       "url": "https://github.com/OpenWhispr/openwhispr",
       "lang": "JavaScript",
-      "stars": 13361,
+      "stars": 13476,
       "topics": [
         "ai",
         "anthropic",
@@ -9634,7 +9592,7 @@
       "name": "mg-styles-15",
       "url": "https://github.com/Vincentwei1021/mg-styles-15",
       "lang": "Python",
-      "stars": 4881,
+      "stars": 4905,
       "topics": [],
       "starredAt": "2026-10-23T01:37:27Z",
       "links": [
@@ -9667,7 +9625,7 @@
       "name": "pdoom-video",
       "url": "https://github.com/mexicat/pdoom-video",
       "lang": "TypeScript",
-      "stars": 4134,
+      "stars": 4136,
       "topics": [],
       "starredAt": "2026-10-23T01:35:18Z",
       "links": [],
@@ -9696,7 +9654,7 @@
       "name": "ClaudeAnimationBase",
       "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
       "lang": "JavaScript",
-      "stars": 3661,
+      "stars": 3680,
       "topics": [],
       "starredAt": "2026-10-23T01:37:43Z",
       "links": [],
@@ -9729,7 +9687,7 @@
       "name": "PDoomVideo",
       "url": "https://github.com/JohnHeibel/PDoomVideo",
       "lang": "JavaScript",
-      "stars": 3101,
+      "stars": 3108,
       "topics": [],
       "starredAt": "2026-10-23T01:35:33Z",
       "links": [],
@@ -9758,7 +9716,7 @@
       "name": "awesome-claude-5-5-videos",
       "url": "https://github.com/athemeroy/awesome-claude-5-5-videos",
       "lang": "Python",
-      "stars": 1123,
+      "stars": 1127,
       "topics": [
         "ai-video",
         "awesome",
@@ -9865,7 +9823,7 @@
       "name": "luna",
       "url": "https://github.com/miqdadbadjuber/luna",
       "lang": "Python",
-      "stars": 443,
+      "stars": 446,
       "topics": [],
       "starredAt": "2026-11-20T00:09:29Z",
       "links": [],
@@ -9898,7 +9856,7 @@
       "name": "ohmyzsh",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
       "lang": "Shell",
-      "stars": 191200,
+      "stars": 191234,
       "topics": [
         "cli",
         "cli-app",
@@ -9947,74 +9905,12 @@
       "hasNotes": true
     },
     {
-      "slug": "Egonex-AI/Understand-Anything",
-      "owner": "Egonex-AI",
-      "name": "Understand-Anything",
-      "url": "https://github.com/Egonex-AI/Understand-Anything",
-      "lang": "TypeScript",
-      "stars": 96389,
-      "topics": [
-        "antigravity-skills",
-        "business-knowledge",
-        "claude-code",
-        "claude-skills",
-        "codebase-analysis",
-        "codex",
-        "codex-skills",
-        "developer-tools-ai-agent",
-        "gemini-cli-skills",
-        "karpathy-llm-wiki",
-        "knowledge-base",
-        "knowledge-graph",
-        "memory",
-        "opencode-skills",
-        "pi-agent",
-        "understandcode",
-        "vibe-coding"
-      ],
-      "starredAt": "2026-10-16T15:52:16Z",
-      "links": [
-        {
-          "label": "site",
-          "url": "https://understand-anything.com/"
-        }
-      ],
-      "oneLiner": "Claude Code plugin that turns a codebase into an explorable knowledge graph",
-      "what": "A Claude Code plugin (also Codex, Cursor, Copilot, Gemini CLI and others) that runs a multi-agent pass over your project and builds a knowledge graph of files, functions, classes and dependencies, with a dashboard to explore it and plain-English summaries per node.",
-      "howTo": [
-        {
-          "type": "text",
-          "value": "inside Claude Code:"
-        },
-        {
-          "type": "code",
-          "lang": "javascript",
-          "value": "/plugin marketplace add Egonex-AI/Understand-Anything\n/plugin install understand-anything\n/understand"
-        },
-        {
-          "type": "text",
-          "value": "The graph is saved to <code>.ua/knowledge-graph.json</code>. First run on a big repo burns a lot of tokens."
-        }
-      ],
-      "reachFor": "onboarding onto a large unfamiliar codebase.",
-      "categories": [
-        "code-quality-dev-tools",
-        "diagrams-visuals"
-      ],
-      "primaryCategory": "code-quality-dev-tools",
-      "group": {
-        "code-quality-dev-tools": "",
-        "diagrams-visuals": ""
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "tw93/Mole",
       "owner": "tw93",
       "name": "Mole",
       "url": "https://github.com/tw93/Mole",
       "lang": "Shell",
-      "stars": 78119,
+      "stars": 78203,
       "topics": [
         "analyzer",
         "appcleaner",
@@ -10069,7 +9965,7 @@
       "name": "alacritty",
       "url": "https://github.com/alacritty/alacritty",
       "lang": "Rust",
-      "stars": 66535,
+      "stars": 66482,
       "topics": [
         "bsd",
         "gpu",
@@ -10113,7 +10009,7 @@
       "name": "ghostty",
       "url": "https://github.com/ghostty-org/ghostty",
       "lang": "Zig",
-      "stars": 65236,
+      "stars": 65192,
       "topics": [],
       "starredAt": "2025-03-07T10:21:16Z",
       "links": [
@@ -10146,7 +10042,7 @@
       "name": "typst",
       "url": "https://github.com/typst/typst",
       "lang": "Rust",
-      "stars": 57935,
+      "stars": 57888,
       "topics": [
         "compiler",
         "markup",
@@ -10189,7 +10085,7 @@
       "name": "insomnia",
       "url": "https://github.com/Kong/insomnia",
       "lang": "TypeScript",
-      "stars": 40225,
+      "stars": 40226,
       "topics": [
         "api",
         "api-client",
@@ -10233,7 +10129,7 @@
       "name": "vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
       "lang": "Swift",
-      "stars": 38766,
+      "stars": 38881,
       "topics": [
         "alt-tab",
         "app-uninstaller",
@@ -10283,7 +10179,7 @@
       "name": "UTM",
       "url": "https://github.com/utmapp/UTM",
       "lang": "Swift",
-      "stars": 37320,
+      "stars": 37345,
       "topics": [
         "apple",
         "emulation",
@@ -10326,7 +10222,7 @@
       "name": "husky",
       "url": "https://github.com/typicode/husky",
       "lang": "JavaScript",
-      "stars": 35422,
+      "stars": 35421,
       "topics": [
         "commit",
         "git",
@@ -10369,7 +10265,7 @@
       "name": "biome",
       "url": "https://github.com/biomejs/biome",
       "lang": "Rust",
-      "stars": 26445,
+      "stars": 26369,
       "topics": [
         "css",
         "formatter",
@@ -10413,7 +10309,7 @@
       "name": "squoosh",
       "url": "https://github.com/GoogleChromeLabs/squoosh",
       "lang": "TypeScript",
-      "stars": 26296,
+      "stars": 26301,
       "topics": [],
       "starredAt": "2026-11-16T05:19:59Z",
       "links": [
@@ -10446,7 +10342,7 @@
       "name": "Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "lang": "Python",
-      "stars": 25692,
+      "stars": 25779,
       "topics": [
         "async",
         "asyncio",
@@ -10499,7 +10395,7 @@
       "name": "semgrep",
       "url": "https://github.com/semgrep/semgrep",
       "lang": "C",
-      "stars": 18332,
+      "stars": 18348,
       "topics": [
         "c",
         "go",
@@ -10549,7 +10445,7 @@
       "name": "kiri",
       "url": "https://github.com/libracoder/kiri",
       "lang": "Rust",
-      "stars": 17867,
+      "stars": 18015,
       "topics": [
         "containers",
         "docker",
@@ -10595,7 +10491,7 @@
       "name": "ast-grep",
       "url": "https://github.com/ast-grep/ast-grep",
       "lang": "Rust",
-      "stars": 17153,
+      "stars": 17099,
       "topics": [
         "ast",
         "babel",
@@ -10645,7 +10541,7 @@
       "name": "knip",
       "url": "https://github.com/webpro-nl/knip",
       "lang": "TypeScript",
-      "stars": 12842,
+      "stars": 12850,
       "topics": [
         "deadcode",
         "dependency-analysis",
@@ -10690,7 +10586,7 @@
       "name": "pdfkit",
       "url": "https://github.com/foliojs/pdfkit",
       "lang": "JavaScript",
-      "stars": 10745,
+      "stars": 10746,
       "topics": [],
       "starredAt": "2023-02-18T23:00:33Z",
       "links": [
@@ -10729,7 +10625,7 @@
       "name": "jscpd",
       "url": "https://github.com/kucherenko/jscpd",
       "lang": "Rust",
-      "stars": 6696,
+      "stars": 6701,
       "topics": [
         "ai",
         "cli",
@@ -10784,7 +10680,7 @@
       "name": "fallow",
       "url": "https://github.com/fallow-rs/fallow",
       "lang": "Rust",
-      "stars": 5508,
+      "stars": 5522,
       "topics": [
         "architecture",
         "circular-dependencies",
@@ -10837,7 +10733,7 @@
       "name": "opengrep",
       "url": "https://github.com/opengrep/opengrep",
       "lang": "OCaml",
-      "stars": 3505,
+      "stars": 3512,
       "topics": [],
       "starredAt": "2026-10-27T09:57:28Z",
       "links": [
@@ -10917,7 +10813,7 @@
       "name": "pikepdf",
       "url": "https://github.com/pikepdf/pikepdf",
       "lang": "Python",
-      "stars": 2839,
+      "stars": 2840,
       "topics": [
         "existing-pdfs",
         "pdf",
@@ -11011,7 +10907,7 @@
       "name": "Insomnia",
       "url": "https://github.com/krishhgg/Insomnia",
       "lang": "Swift",
-      "stars": 2253,
+      "stars": 2262,
       "topics": [
         "ai-agents",
         "amphetamine-alternative",
@@ -11149,7 +11045,7 @@
       "name": "open-design",
       "url": "https://github.com/nexu-io/open-design",
       "lang": "TypeScript",
-      "stars": 112210,
+      "stars": 112339,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -11208,7 +11104,7 @@
       "name": "react-bits",
       "url": "https://github.com/DavidHDev/react-bits",
       "lang": "JavaScript",
-      "stars": 54229,
+      "stars": 54319,
       "topics": [
         "3d",
         "animations",
@@ -11259,7 +11155,7 @@
       "name": "ai-website-cloner-template",
       "url": "https://github.com/JCodesMore/ai-website-cloner-template",
       "lang": "TypeScript",
-      "stars": 41115,
+      "stars": 41153,
       "topics": [
         "ai",
         "ai-agents",
@@ -11312,7 +11208,7 @@
       "name": "fullPage.js",
       "url": "https://github.com/alvarotrigo/fullPage.js",
       "lang": "JavaScript",
-      "stars": 35338,
+      "stars": 35335,
       "topics": [
         "fullpage",
         "fullscreen",
@@ -11364,7 +11260,7 @@
       "name": "Sortable",
       "url": "https://github.com/SortableJS/Sortable",
       "lang": "JavaScript",
-      "stars": 31207,
+      "stars": 31206,
       "topics": [
         "drag",
         "drag-and-drop",
@@ -11414,7 +11310,7 @@
       "name": "openui",
       "url": "https://github.com/thesysdev/openui",
       "lang": "TypeScript",
-      "stars": 23606,
+      "stars": 23907,
       "topics": [
         "ag-ui",
         "agent",
@@ -11459,7 +11355,7 @@
       "name": "awesome-shadcn-ui",
       "url": "https://github.com/birobirobiro/awesome-shadcn-ui",
       "lang": "TypeScript",
-      "stars": 20952,
+      "stars": 20951,
       "topics": [
         "awesome",
         "awesome-list",
@@ -11496,7 +11392,7 @@
       "name": "lenis",
       "url": "https://github.com/darkroomengineering/lenis",
       "lang": "TypeScript",
-      "stars": 17796,
+      "stars": 17828,
       "topics": [
         "darkroom-engineering",
         "performance",
@@ -11545,7 +11441,7 @@
       "name": "fumadocs",
       "url": "https://github.com/fuma-nama/fumadocs",
       "lang": "TypeScript",
-      "stars": 13830,
+      "stars": 13836,
       "topics": [
         "app-router",
         "content-collections",
@@ -11642,7 +11538,7 @@
       "name": "liquid-glass-react",
       "url": "https://github.com/rdev/liquid-glass-react",
       "lang": "TypeScript",
-      "stars": 6947,
+      "stars": 6958,
       "topics": [],
       "starredAt": "2026-02-15T00:18:03Z",
       "links": [],
@@ -11675,7 +11571,7 @@
       "name": "figcraft",
       "url": "https://github.com/storytold/figcraft",
       "lang": "Rust",
-      "stars": 6006,
+      "stars": 6043,
       "topics": [
         "design",
         "rust",
@@ -11759,7 +11655,7 @@
       "name": "anatomy",
       "url": "https://github.com/thebuggeddev/anatomy",
       "lang": "TypeScript",
-      "stars": 3985,
+      "stars": 3987,
       "topics": [],
       "starredAt": "2026-08-30T15:59:55Z",
       "links": [
@@ -11793,7 +11689,7 @@
       "name": "stisla",
       "url": "https://github.com/stisla/stisla",
       "lang": "CSS",
-      "stars": 3762,
+      "stars": 3761,
       "topics": [
         "admin",
         "bootstrap",
@@ -11833,7 +11729,7 @@
       "name": "blocks",
       "url": "https://github.com/tailark/blocks",
       "lang": "TypeScript",
-      "stars": 2359,
+      "stars": 2360,
       "topics": [],
       "starredAt": "2025-03-15T05:28:39Z",
       "links": [
@@ -11871,7 +11767,7 @@
       "name": "dialkit",
       "url": "https://github.com/joshpuckett/dialkit",
       "lang": "TypeScript",
-      "stars": 1470,
+      "stars": 1484,
       "topics": [],
       "starredAt": "2026-11-11T07:16:13Z",
       "links": [],
@@ -11905,7 +11801,7 @@
       "name": "magic-portfolio",
       "url": "https://github.com/once-ui-system/magic-portfolio",
       "lang": "TypeScript",
-      "stars": 1432,
+      "stars": 1433,
       "topics": [
         "cv",
         "nextjs",
@@ -12102,7 +11998,7 @@
       "name": "extract-design-system",
       "url": "https://github.com/arvindrk/extract-design-system",
       "lang": "TypeScript",
-      "stars": 395,
+      "stars": 398,
       "topics": [
         "agent-skills",
         "automation",
@@ -12199,7 +12095,7 @@
       "name": "Liquid-Glass",
       "url": "https://github.com/zakisheriff/Liquid-Glass",
       "lang": "TypeScript",
-      "stars": 351,
+      "stars": 354,
       "topics": [
         "apple",
         "apple-liquid-glass",
@@ -12511,7 +12407,7 @@
       "name": "OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
       "lang": "TypeScript",
-      "stars": 47264,
+      "stars": 47487,
       "topics": [],
       "starredAt": "2026-11-11T09:20:03Z",
       "links": [],
@@ -12542,7 +12438,7 @@
       "name": "awesome-ai-research-writing",
       "url": "https://github.com/Leey21/awesome-ai-research-writing",
       "lang": null,
-      "stars": 36749,
+      "stars": 36770,
       "topics": [],
       "starredAt": "2026-11-16T05:19:49Z",
       "links": [],
@@ -12565,7 +12461,7 @@
       "name": "storm",
       "url": "https://github.com/stanford-oval/storm",
       "lang": "Python",
-      "stars": 32053,
+      "stars": 32058,
       "topics": [
         "agentic-rag",
         "deep-research",
@@ -12613,7 +12509,7 @@
       "name": "paper-orchestra",
       "url": "https://github.com/google-research/paper-orchestra",
       "lang": "Python",
-      "stars": 7694,
+      "stars": 7719,
       "topics": [
         "ai-research-assistant",
         "multi-agent-systems"
@@ -12650,7 +12546,7 @@
       "name": "excalidraw",
       "url": "https://github.com/excalidraw/excalidraw",
       "lang": "TypeScript",
-      "stars": 137406,
+      "stars": 137480,
       "topics": [
         "canvas",
         "collaboration",
@@ -12701,7 +12597,7 @@
       "name": "mermaid",
       "url": "https://github.com/mermaid-js/mermaid",
       "lang": "TypeScript",
-      "stars": 91447,
+      "stars": 91466,
       "topics": [
         "diagrams",
         "diagrams-as-code",
@@ -12753,7 +12649,7 @@
       "name": "laravel-brain",
       "url": "https://github.com/laramint/laravel-brain",
       "lang": "PHP",
-      "stars": 944,
+      "stars": 945,
       "topics": [
         "brain",
         "laramint",
@@ -12896,7 +12792,7 @@
       "name": "n8n",
       "url": "https://github.com/n8n-io/n8n",
       "lang": "TypeScript",
-      "stars": 214128,
+      "stars": 214255,
       "topics": [
         "ai",
         "apis",
@@ -12951,7 +12847,7 @@
       "name": "uptime-kuma",
       "url": "https://github.com/louislam/uptime-kuma",
       "lang": "JavaScript",
-      "stars": 95536,
+      "stars": 95597,
       "topics": [
         "docker",
         "monitor",
@@ -12998,7 +12894,7 @@
       "name": "coolify",
       "url": "https://github.com/coollabsio/coolify",
       "lang": "PHP",
-      "stars": 68299,
+      "stars": 68341,
       "topics": [
         "coolify",
         "databases",
@@ -13059,7 +12955,7 @@
       "name": "odoo",
       "url": "https://github.com/odoo/odoo",
       "lang": "Python",
-      "stars": 56491,
+      "stars": 56513,
       "topics": [
         "apps",
         "business",
@@ -13105,7 +13001,7 @@
       "name": "kubernetes-the-hard-way",
       "url": "https://github.com/kelseyhightower/kubernetes-the-hard-way",
       "lang": null,
-      "stars": 50992,
+      "stars": 51005,
       "topics": [],
       "starredAt": "2026-08-17T02:29:33Z",
       "links": [],
@@ -13130,7 +13026,7 @@
       "name": "metabase",
       "url": "https://github.com/metabase/metabase",
       "lang": "Clojure",
-      "stars": 50937,
+      "stars": 50954,
       "topics": [
         "analytics",
         "bi",
@@ -13183,7 +13079,7 @@
       "name": "paperless-ngx",
       "url": "https://github.com/paperless-ngx/paperless-ngx",
       "lang": "Python",
-      "stars": 49289,
+      "stars": 49344,
       "topics": [
         "ai",
         "angular",
@@ -13234,7 +13130,7 @@
       "name": "postiz-app",
       "url": "https://github.com/gitroomhq/postiz-app",
       "lang": "TypeScript",
-      "stars": 43770,
+      "stars": 43828,
       "topics": [
         "agents",
         "ai-agents",
@@ -13282,7 +13178,7 @@
       "name": "chatwoot",
       "url": "https://github.com/chatwoot/chatwoot",
       "lang": "Ruby",
-      "stars": 41438,
+      "stars": 41508,
       "topics": [
         "actioncable",
         "chat-widget",
@@ -13337,7 +13233,7 @@
       "name": "umami",
       "url": "https://github.com/umami-software/umami",
       "lang": "TypeScript",
-      "stars": 40791,
+      "stars": 40824,
       "topics": [
         "analytics",
         "audience-segmentation",
@@ -13381,7 +13277,7 @@
       "name": "portainer",
       "url": "https://github.com/portainer/portainer",
       "lang": "TypeScript",
-      "stars": 38995,
+      "stars": 38998,
       "topics": [
         "docker",
         "docker-compose",
@@ -13429,7 +13325,7 @@
       "name": "filebrowser",
       "url": "https://github.com/filebrowser/filebrowser",
       "lang": "Go",
-      "stars": 35806,
+      "stars": 35805,
       "topics": [
         "file-browser",
         "file-manager",
@@ -13466,7 +13362,7 @@
       "name": "cli",
       "url": "https://github.com/googleworkspace/cli",
       "lang": "Rust",
-      "stars": 32768,
+      "stars": 32789,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -13517,7 +13413,7 @@
       "name": "budibase",
       "url": "https://github.com/Budibase/budibase",
       "lang": "TypeScript",
-      "stars": 28471,
+      "stars": 28472,
       "topics": [
         "ai-agents",
         "ai-agents-automation",
@@ -13572,7 +13468,7 @@
       "name": "dub.link",
       "url": "https://github.com/dubinc/dub.link",
       "lang": "TypeScript",
-      "stars": 25303,
+      "stars": 25313,
       "topics": [
         "clickhouse",
         "mysql",
@@ -13617,7 +13513,7 @@
       "name": "openobserve",
       "url": "https://github.com/openobserve/openobserve",
       "lang": "TypeScript",
-      "stars": 23425,
+      "stars": 23440,
       "topics": [
         "analytics",
         "apm",
@@ -13672,7 +13568,7 @@
       "name": "iii",
       "url": "https://github.com/iii-hq/iii",
       "lang": "Rust",
-      "stars": 18996,
+      "stars": 19006,
       "topics": [
         "agents",
         "ai",
@@ -13724,7 +13620,7 @@
       "name": "opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "lang": "Python",
-      "stars": 18387,
+      "stars": 18398,
       "topics": [
         "alerting",
         "ci-cd",
@@ -13778,7 +13674,7 @@
       "name": "postal",
       "url": "https://github.com/postalserver/postal",
       "lang": "Ruby",
-      "stars": 17035,
+      "stars": 17039,
       "topics": [
         "mail",
         "mail-server",
@@ -13817,7 +13713,7 @@
       "name": "trigger.dev",
       "url": "https://github.com/triggerdotdev/trigger.dev",
       "lang": "TypeScript",
-      "stars": 16947,
+      "stars": 16957,
       "topics": [
         "ai",
         "ai-agent-framework",
@@ -13870,7 +13766,7 @@
       "name": "mailcow-dockerized",
       "url": "https://github.com/mailcow/mailcow-dockerized",
       "lang": "PHP",
-      "stars": 13932,
+      "stars": 13935,
       "topics": [
         "acme",
         "clamav",
@@ -13922,7 +13818,7 @@
       "name": "komodo",
       "url": "https://github.com/moghtech/komodo",
       "lang": "Rust",
-      "stars": 13194,
+      "stars": 13211,
       "topics": [],
       "starredAt": "2025-02-13T07:20:43Z",
       "links": [
@@ -13955,7 +13851,7 @@
       "name": "RedisInsight",
       "url": "https://github.com/redis/RedisInsight",
       "lang": "TypeScript",
-      "stars": 8970,
+      "stars": 8968,
       "topics": [
         "database-gui",
         "redis",
@@ -14040,7 +13936,7 @@
       "name": "brightbean-studio",
       "url": "https://github.com/brightbeanxyz/brightbean-studio",
       "lang": "Python",
-      "stars": 2721,
+      "stars": 2725,
       "topics": [
         "agpl",
         "buffer-alternative",
@@ -14126,7 +14022,7 @@
       "name": "every-app",
       "url": "https://github.com/every-app/every-app",
       "lang": "TypeScript",
-      "stars": 1400,
+      "stars": 1427,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -14247,7 +14143,7 @@
       "name": "filament",
       "url": "https://github.com/filamentphp/filament",
       "lang": "PHP",
-      "stars": 32719,
+      "stars": 32729,
       "topics": [
         "admin",
         "alpine-js",
@@ -14294,7 +14190,7 @@
       "name": "laravel-activitylog",
       "url": "https://github.com/spatie/laravel-activitylog",
       "lang": "PHP",
-      "stars": 5917,
+      "stars": 5916,
       "topics": [
         "audit",
         "laravel",
@@ -14376,7 +14272,7 @@
       "name": "lav_sms",
       "url": "https://github.com/4jean/lav_sms",
       "lang": "PHP",
-      "stars": 1195,
+      "stars": 1196,
       "topics": [
         "education",
         "manage-exams",
@@ -14465,7 +14361,7 @@
       "name": "awesome",
       "url": "https://github.com/sindresorhus/awesome",
       "lang": null,
-      "stars": 552589,
+      "stars": 553228,
       "topics": [
         "awesome",
         "awesome-list",
@@ -14494,7 +14390,7 @@
       "name": "public-apis",
       "url": "https://github.com/public-apis/public-apis",
       "lang": "Python",
-      "stars": 504786,
+      "stars": 504999,
       "topics": [
         "api",
         "apis",
@@ -14531,7 +14427,7 @@
       "name": "awesome-python",
       "url": "https://github.com/vinta/awesome-python",
       "lang": "Python",
-      "stars": 340051,
+      "stars": 340299,
       "topics": [
         "awesome",
         "awesome-list",
@@ -14566,7 +14462,7 @@
       "name": "Python",
       "url": "https://github.com/TheAlgorithms/Python",
       "lang": "Python",
-      "stars": 226809,
+      "stars": 226827,
       "topics": [
         "algorithm",
         "algorithm-competitions",
@@ -14609,7 +14505,7 @@
       "name": "awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "lang": "Go",
-      "stars": 199541,
+      "stars": 199760,
       "topics": [
         "awesome",
         "awesome-list",
@@ -14644,7 +14540,7 @@
       "name": "javascript-algorithms",
       "url": "https://github.com/trekhleb/javascript-algorithms",
       "lang": "JavaScript",
-      "stars": 196768,
+      "stars": 196763,
       "topics": [
         "algorithm",
         "algorithms",
@@ -14676,7 +14572,7 @@
       "name": "awesome-mac",
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "lang": "Swift",
-      "stars": 120951,
+      "stars": 121037,
       "topics": [
         "app",
         "apple",
@@ -14725,7 +14621,7 @@
       "name": "ML-For-Beginners",
       "url": "https://github.com/microsoft/ML-For-Beginners",
       "lang": "Jupyter Notebook",
-      "stars": 92809,
+      "stars": 92836,
       "topics": [
         "data-science",
         "education",
@@ -14763,7 +14659,7 @@
       "name": "awesome-interview-questions",
       "url": "https://github.com/DopplerHQ/awesome-interview-questions",
       "lang": null,
-      "stars": 86014,
+      "stars": 86031,
       "topics": [
         "android-interview-questions",
         "angularjs-interview-questions",
@@ -14801,7 +14697,7 @@
       "name": "open-source-mac-os-apps",
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
       "lang": "JavaScript",
-      "stars": 52326,
+      "stars": 52357,
       "topics": [
         "applications",
         "apps",
@@ -14848,7 +14744,7 @@
       "name": "Data-Science-For-Beginners",
       "url": "https://github.com/microsoft/Data-Science-For-Beginners",
       "lang": "Jupyter Notebook",
-      "stars": 38376,
+      "stars": 38398,
       "topics": [
         "data-analysis",
         "data-science",
@@ -14880,7 +14776,7 @@
       "name": "CheatSheetSeries",
       "url": "https://github.com/OWASP/CheatSheetSeries",
       "lang": "JavaScript",
-      "stars": 34465,
+      "stars": 34481,
       "topics": [
         "application-security",
         "appsec",
@@ -15022,7 +14918,7 @@
       "name": "awesome-remote-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
       "lang": null,
-      "stars": 5697,
+      "stars": 5817,
       "topics": [
         "mcp"
       ],
@@ -15080,7 +14976,7 @@
       "name": "Amazing-Python-Scripts",
       "url": "https://github.com/avinashkranjan/Amazing-Python-Scripts",
       "lang": "Jupyter Notebook",
-      "stars": 3738,
+      "stars": 3740,
       "topics": [
         "artificial-intelligence",
         "hacktoberfest",
@@ -15118,7 +15014,7 @@
       "name": "AI-Red-Teaming-Guide",
       "url": "https://github.com/requie/AI-Red-Teaming-Guide",
       "lang": null,
-      "stars": 1089,
+      "stars": 1092,
       "topics": [
         "ai",
         "ai-red-team",
@@ -15335,7 +15231,7 @@
       "name": "lynx",
       "url": "https://github.com/lynx-family/lynx",
       "lang": "C++",
-      "stars": 15322,
+      "stars": 15323,
       "topics": [
         "cross-platform",
         "lynx",
@@ -15373,7 +15269,7 @@
       "name": "fl_chart",
       "url": "https://github.com/imaNNeo/fl_chart",
       "lang": "Dart",
-      "stars": 7595,
+      "stars": 7596,
       "topics": [
         "barchart",
         "candlestick",
@@ -15569,7 +15465,7 @@
       "name": "whatsapp-web.js",
       "url": "https://github.com/wwebjs/whatsapp-web.js",
       "lang": "JavaScript",
-      "stars": 23050,
+      "stars": 23062,
       "topics": [
         "api",
         "bot",
@@ -15668,7 +15564,7 @@
       "name": "Baileys",
       "url": "https://github.com/WhiskeySockets/Baileys",
       "lang": "TypeScript",
-      "stars": 11952,
+      "stars": 11961,
       "topics": [
         "bun",
         "deno",
@@ -15710,7 +15606,7 @@
       "name": "whatsmeow",
       "url": "https://github.com/tulir/whatsmeow",
       "lang": "Go",
-      "stars": 8110,
+      "stars": 8123,
       "topics": [
         "go",
         "golang",
@@ -15748,7 +15644,7 @@
       "name": "waha",
       "url": "https://github.com/devlikeapro/waha",
       "lang": "TypeScript",
-      "stars": 8085,
+      "stars": 8100,
       "topics": [
         "ai-bot",
         "bot",
@@ -15798,7 +15694,7 @@
       "name": "go-whatsapp-web-multidevice",
       "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
       "lang": "Go",
-      "stars": 5201,
+      "stars": 5214,
       "topics": [
         "bot",
         "go",
@@ -15945,7 +15841,7 @@
       "name": "rea",
       "url": "https://github.com/morluto/rea",
       "lang": "TypeScript",
-      "stars": 499152,
+      "stars": 500411,
       "topics": [
         "agent-skills",
         "ai",
@@ -16000,7 +15896,7 @@
       "name": "ghidra",
       "url": "https://github.com/NationalSecurityAgency/ghidra",
       "lang": "Java",
-      "stars": 103027,
+      "stars": 103135,
       "topics": [
         "disassembler",
         "reverse-engineering",
@@ -16032,7 +15928,7 @@
       "name": "strix",
       "url": "https://github.com/usestrix/strix",
       "lang": "Python",
-      "stars": 80398,
+      "stars": 80586,
       "topics": [
         "agents",
         "ai-hacking",
@@ -16087,7 +15983,7 @@
       "name": "shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
       "lang": "TypeScript",
-      "stars": 53847,
+      "stars": 54410,
       "topics": [
         "ai-penetration-testing",
         "ai-security",
@@ -16142,7 +16038,7 @@
       "name": "heretic",
       "url": "https://github.com/p-e-w/heretic",
       "lang": "Python",
-      "stars": 47095,
+      "stars": 47268,
       "topics": [
         "abliteration",
         "anti-censorship",
@@ -16184,7 +16080,7 @@
       "name": "pentagi",
       "url": "https://github.com/vxcontrol/pentagi",
       "lang": "Go",
-      "stars": 36201,
+      "stars": 36266,
       "topics": [
         "ai-agents",
         "ai-security-tool",
@@ -16237,7 +16133,7 @@
       "name": "nuclei",
       "url": "https://github.com/projectdiscovery/nuclei",
       "lang": "Go",
-      "stars": 33774,
+      "stars": 33801,
       "topics": [
         "attack-surface",
         "cve-scanner",
@@ -16283,7 +16179,7 @@
       "name": "trufflehog",
       "url": "https://github.com/trufflesecurity/trufflehog",
       "lang": "Go",
-      "stars": 30062,
+      "stars": 30079,
       "topics": [
         "credentials",
         "devsecops",
@@ -16330,7 +16226,7 @@
       "name": "promptfoo",
       "url": "https://github.com/promptfoo/promptfoo",
       "lang": "TypeScript",
-      "stars": 28374,
+      "stars": 28457,
       "topics": [
         "ci",
         "ci-cd",
@@ -16378,12 +16274,59 @@
       "hasNotes": true
     },
     {
+      "slug": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "lang": "Python",
+      "stars": 15599,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "starredAt": "2026-11-17T09:24:47Z",
+      "links": [
+        {
+          "label": "homepage",
+          "url": "https://decepticon.red"
+        }
+      ],
+      "oneLiner": "Autonomous red-team agent (LangGraph)",
+      "what": "Decepticon is a LangGraph-based agent for red-team engagements, usable from its own CLI or as an MCP server in Claude Code/Codex.",
+      "howTo": [
+        {
+          "type": "code",
+          "lang": "bash",
+          "value": "curl -fsSL https://decepticon.red/install | bash\ndecepticon onboard   # pick provider, key, model\ndecepticon\n# or expose to Claude Code:\nclaude mcp add --scope user decepticon -- decepticon mcp serve"
+        }
+      ],
+      "reachFor": "You run authorized red-team exercises and want an agent to drive the playbook.",
+      "categories": [
+        "cybersecurity"
+      ],
+      "primaryCategory": "cybersecurity",
+      "group": {
+        "cybersecurity": "AI pentest agents"
+      },
+      "hasNotes": true
+    },
+    {
       "slug": "juice-shop/juice-shop",
       "owner": "juice-shop",
       "name": "juice-shop",
       "url": "https://github.com/juice-shop/juice-shop",
       "lang": "TypeScript",
-      "stars": 14764,
+      "stars": 14777,
       "topics": [
         "24pullrequests",
         "application-security",
@@ -16432,7 +16375,7 @@
       "name": "codex-security",
       "url": "https://github.com/openai/codex-security",
       "lang": "TypeScript",
-      "stars": 14723,
+      "stars": 14746,
       "topics": [
         "ai-security",
         "application-security",
@@ -16482,7 +16425,7 @@
       "name": "DVWA",
       "url": "https://github.com/digininja/DVWA",
       "lang": "PHP",
-      "stars": 14174,
+      "stars": 14182,
       "topics": [
         "dvwa",
         "hacking",
@@ -16514,59 +16457,12 @@
       "hasNotes": true
     },
     {
-      "slug": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "lang": "Python",
-      "stars": 13229,
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "starredAt": "2026-11-17T09:24:47Z",
-      "links": [
-        {
-          "label": "homepage",
-          "url": "https://decepticon.red"
-        }
-      ],
-      "oneLiner": "Autonomous red-team agent (LangGraph)",
-      "what": "Decepticon is a LangGraph-based agent for red-team engagements, usable from its own CLI or as an MCP server in Claude Code/Codex.",
-      "howTo": [
-        {
-          "type": "code",
-          "lang": "bash",
-          "value": "curl -fsSL https://decepticon.red/install | bash\ndecepticon onboard   # pick provider, key, model\ndecepticon\n# or expose to Claude Code:\nclaude mcp add --scope user decepticon -- decepticon mcp serve"
-        }
-      ],
-      "reachFor": "You run authorized red-team exercises and want an agent to drive the playbook.",
-      "categories": [
-        "cybersecurity"
-      ],
-      "primaryCategory": "cybersecurity",
-      "group": {
-        "cybersecurity": "AI pentest agents"
-      },
-      "hasNotes": true
-    },
-    {
       "slug": "beenuar/AiSOC",
       "owner": "beenuar",
       "name": "AiSOC",
       "url": "https://github.com/beenuar/AiSOC",
       "lang": "Python",
-      "stars": 10021,
+      "stars": 9003,
       "topics": [
         "agentic-ai",
         "ai-security",
@@ -16625,7 +16521,7 @@
       "name": "AI-Infra-Guard",
       "url": "https://github.com/Tencent/AI-Infra-Guard",
       "lang": "Python",
-      "stars": 7951,
+      "stars": 7964,
       "topics": [
         "agent",
         "agent-security",
@@ -16680,7 +16576,7 @@
       "name": "clamav",
       "url": "https://github.com/Cisco-Talos/clamav",
       "lang": "C",
-      "stars": 7866,
+      "stars": 7870,
       "topics": [
         "antivirus",
         "clamav",
@@ -16719,7 +16615,7 @@
       "name": "claude-code-security-review",
       "url": "https://github.com/anthropics/claude-code-security-review",
       "lang": "Python",
-      "stars": 7348,
+      "stars": 7362,
       "topics": [],
       "starredAt": "2026-10-28T11:34:53Z",
       "links": [],
@@ -16748,7 +16644,7 @@
       "name": "artex-global",
       "url": "https://github.com/jiwoochris/artex-global",
       "lang": "Go",
-      "stars": 6466,
+      "stars": 6522,
       "topics": [
         "ai-agent",
         "autonomous-agents",
@@ -16792,7 +16688,7 @@
       "name": "PyRIT",
       "url": "https://github.com/microsoft/PyRIT",
       "lang": "Python",
-      "stars": 5355,
+      "stars": 5367,
       "topics": [
         "ai-attacks",
         "ai-evals",
@@ -16851,7 +16747,7 @@
       "name": "CyberStrike",
       "url": "https://github.com/CyberStrikeus/CyberStrike",
       "lang": "TypeScript",
-      "stars": 4239,
+      "stars": 4287,
       "topics": [
         "agents",
         "ai-hacking",
@@ -16906,7 +16802,7 @@
       "name": "ARTEX",
       "url": "https://github.com/RuoJi6/ARTEX",
       "lang": "Go",
-      "stars": 3901,
+      "stars": 3956,
       "topics": [
         "agent",
         "artex",
@@ -16944,7 +16840,7 @@
       "name": "redamon",
       "url": "https://github.com/samugit83/redamon",
       "lang": "Python",
-      "stars": 3728,
+      "stars": 3735,
       "topics": [
         "agentic-ai",
         "ai",
@@ -16999,7 +16895,7 @@
       "name": "pentestagent",
       "url": "https://github.com/GH05TCREW/pentestagent",
       "lang": "Python",
-      "stars": 3381,
+      "stars": 3384,
       "topics": [
         "ai",
         "ai-agents",
@@ -17127,7 +17023,7 @@
       "name": "crAPI",
       "url": "https://github.com/OWASP/crAPI",
       "lang": "Java",
-      "stars": 1672,
+      "stars": 1677,
       "topics": [
         "api",
         "apisecurity",
@@ -17160,7 +17056,7 @@
       "name": "scopeweaver",
       "url": "https://github.com/cskwork/scopeweaver",
       "lang": "Go",
-      "stars": 1289,
+      "stars": 1293,
       "topics": [],
       "starredAt": "2026-10-28T09:46:33Z",
       "links": [
@@ -17222,7 +17118,7 @@
       "name": "antares",
       "url": "https://github.com/enowdev/antares",
       "lang": "Go",
-      "stars": 101,
+      "stars": 102,
       "topics": [
         "ai",
         "ai-agent",
@@ -17387,7 +17283,7 @@
       "name": "reflex",
       "url": "https://github.com/reflex-dev/reflex",
       "lang": "Python",
-      "stars": 29088,
+      "stars": 29087,
       "topics": [
         "dashboard",
         "data-analysis",
@@ -17432,7 +17328,7 @@
       "name": "CustomTkinter",
       "url": "https://github.com/TomSchimansky/CustomTkinter",
       "lang": "Python",
-      "stars": 13649,
+      "stars": 13651,
       "topics": [
         "custom",
         "dark-mode",
@@ -17481,7 +17377,7 @@
       "name": "Tkinter-Designer",
       "url": "https://github.com/ParthJadhav/Tkinter-Designer",
       "lang": "Python",
-      "stars": 10256,
+      "stars": 10254,
       "topics": [
         "automatic",
         "collaborate",
@@ -17572,7 +17468,7 @@
       "name": "Modern_GUI_PyDracula_PySide6_or_PyQt6",
       "url": "https://github.com/Wanderson-Magalhaes/Modern_GUI_PyDracula_PySide6_or_PyQt6",
       "lang": "Python",
-      "stars": 3093,
+      "stars": 3094,
       "topics": [],
       "starredAt": "2021-06-29T14:52:01Z",
       "links": [],
@@ -17600,7 +17496,7 @@
       "name": "PyOneDark_Qt_Widgets_Modern_GUI",
       "url": "https://github.com/Wanderson-Magalhaes/PyOneDark_Qt_Widgets_Modern_GUI",
       "lang": "Python",
-      "stars": 1142,
+      "stars": 1141,
       "topics": [],
       "starredAt": "2021-08-13T22:25:21Z",
       "links": [],
@@ -17867,7 +17763,7 @@
       "name": "labelImg",
       "url": "https://github.com/HumanSignal/labelImg",
       "lang": "Python",
-      "stars": 25010,
+      "stars": 25009,
       "topics": [
         "annotations",
         "deep-learning",
@@ -17910,7 +17806,7 @@
       "name": "pandas_exercises",
       "url": "https://github.com/guipsamora/pandas_exercises",
       "lang": "Jupyter Notebook",
-      "stars": 13410,
+      "stars": 13412,
       "topics": [
         "jupyter-notebooks",
         "pandas",
@@ -18638,7 +18534,7 @@
       "name": "misterdownloadmanager",
       "url": "https://github.com/anefzaoui/misterdownloadmanager",
       "lang": "Rust",
-      "stars": 24302,
+      "stars": 24827,
       "topics": [
         "bittorrent-client",
         "debrid",
@@ -18697,7 +18593,7 @@
       "name": "swarm-cursors",
       "url": "https://github.com/DhvanilPatel/swarm-cursors",
       "lang": "JavaScript",
-      "stars": 4292,
+      "stars": 4337,
       "topics": [],
       "starredAt": "2026-11-24T10:30:59Z",
       "links": [
@@ -18852,7 +18748,7 @@
       "name": "system-design-primer",
       "url": "https://github.com/donnemartin/system-design-primer",
       "lang": "Python",
-      "stars": 380388,
+      "stars": 380467,
       "topics": [
         "design",
         "design-patterns",
@@ -18887,7 +18783,7 @@
       "name": "ECC",
       "url": "https://github.com/affaan-m/ECC",
       "lang": "JavaScript",
-      "stars": 322750,
+      "stars": 323366,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -18922,7 +18818,7 @@
       "name": "llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
       "lang": "C++",
-      "stars": 139233,
+      "stars": 139289,
       "topics": [
         "ggml"
       ],
@@ -18950,7 +18846,7 @@
       "name": "OpenCut",
       "url": "https://github.com/OpenCut-app/OpenCut",
       "lang": "TypeScript",
-      "stars": 100438,
+      "stars": 100514,
       "topics": [
         "editor",
         "oss",
@@ -18975,12 +18871,56 @@
       "hasNotes": false
     },
     {
+      "slug": "KnowifyLab/Understand-Anything",
+      "owner": "KnowifyLab",
+      "name": "Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "lang": "TypeScript",
+      "stars": 96532,
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis",
+        "codex",
+        "codex-skills",
+        "developer-tools-ai-agent",
+        "gemini-cli-skills",
+        "karpathy-llm-wiki",
+        "knowledge-base",
+        "knowledge-graph",
+        "memory",
+        "opencode-skills",
+        "pi-agent",
+        "understandcode",
+        "vibe-coding"
+      ],
+      "starredAt": "2026-10-16T15:52:16Z",
+      "links": [
+        {
+          "label": "site",
+          "url": "https://understand-anything.com/"
+        }
+      ],
+      "oneLiner": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
       "slug": "unslothai/unsloth",
       "owner": "unslothai",
       "name": "unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "lang": "Python",
-      "stars": 83978,
+      "stars": 84189,
       "topics": [
         "agent",
         "ai",
@@ -19010,7 +18950,7 @@
           "url": "https://unsloth.ai"
         }
       ],
-      "oneLiner": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "oneLiner": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "what": "",
       "howTo": [],
       "reachFor": "",
@@ -19027,7 +18967,7 @@
       "name": "hindsight",
       "url": "https://github.com/hindsightai/hindsight",
       "lang": "Python",
-      "stars": 73021,
+      "stars": 73651,
       "topics": [
         "agentic-ai",
         "agents",
@@ -19058,7 +18998,7 @@
       "name": "Strata",
       "url": "https://github.com/Niko1221/Strata",
       "lang": "C++",
-      "stars": 63225,
+      "stars": 64143,
       "topics": [],
       "starredAt": "2026-12-12T08:40:06Z",
       "links": [],
@@ -19079,7 +19019,7 @@
       "name": "scientific-agent-skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "lang": "Python",
-      "stars": 60535,
+      "stars": 60650,
       "topics": [
         "agent-skills",
         "ai-scientist",
@@ -19123,7 +19063,7 @@
       "name": "colibri",
       "url": "https://github.com/JustVugg/colibri",
       "lang": "C",
-      "stars": 56325,
+      "stars": 56568,
       "topics": [],
       "starredAt": "2026-12-03T23:48:57Z",
       "links": [
@@ -19149,7 +19089,7 @@
       "name": "ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "lang": "Go",
-      "stars": 41133,
+      "stars": 42673,
       "topics": [
         "ai",
         "ai-agents",
@@ -19191,7 +19131,7 @@
       "name": "timesfm",
       "url": "https://github.com/google-research/timesfm",
       "lang": "Python",
-      "stars": 36334,
+      "stars": 36416,
       "topics": [],
       "starredAt": "2026-12-08T04:26:30Z",
       "links": [
@@ -19217,7 +19157,7 @@
       "name": "astryx",
       "url": "https://github.com/meta/astryx",
       "lang": "TypeScript",
-      "stars": 36237,
+      "stars": 36352,
       "topics": [],
       "starredAt": "2026-12-03T23:52:50Z",
       "links": [
@@ -19243,7 +19183,7 @@
       "name": "infisical",
       "url": "https://github.com/Infisical/infisical",
       "lang": "TypeScript",
-      "stars": 34076,
+      "stars": 34157,
       "topics": [
         "acme",
         "agents",
@@ -19290,7 +19230,7 @@
       "name": "mlx",
       "url": "https://github.com/ml-explore/mlx",
       "lang": "C++",
-      "stars": 29506,
+      "stars": 29512,
       "topics": [
         "mlx"
       ],
@@ -19313,12 +19253,42 @@
       "hasNotes": false
     },
     {
+      "slug": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "name": "sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "lang": "Rust",
+      "stars": 28064,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "starredAt": "2026-12-06T01:22:59Z",
+      "links": [],
+      "oneLiner": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
       "slug": "jub0t/Concat",
       "owner": "jub0t",
       "name": "Concat",
       "url": "https://github.com/jub0t/Concat",
       "lang": "Rust",
-      "stars": 27320,
+      "stars": 27539,
       "topics": [
         "ffmpeg",
         "free-video-editor",
@@ -19360,7 +19330,7 @@
       "name": "omlx",
       "url": "https://github.com/jundot/omlx",
       "lang": "Python",
-      "stars": 25717,
+      "stars": 25788,
       "topics": [
         "apple-silicon",
         "inference-server",
@@ -19393,7 +19363,7 @@
       "name": "responsively-app",
       "url": "https://github.com/responsively-org/responsively-app",
       "lang": "TypeScript",
-      "stars": 25629,
+      "stars": 25630,
       "topics": [
         "contributions-welcome",
         "desktop-app",
@@ -19428,42 +19398,12 @@
       "hasNotes": false
     },
     {
-      "slug": "wrong-nebula/sculta",
-      "owner": "wrong-nebula",
-      "name": "sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "lang": "Rust",
-      "stars": 25524,
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "starredAt": "2026-12-06T01:22:59Z",
-      "links": [],
-      "oneLiner": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "what": "",
-      "howTo": [],
-      "reachFor": "",
-      "categories": [
-        "recently-starred"
-      ],
-      "primaryCategory": "recently-starred",
-      "group": {},
-      "hasNotes": false
-    },
-    {
       "slug": "chidiwilliams/buzz",
       "owner": "chidiwilliams",
       "name": "buzz",
       "url": "https://github.com/chidiwilliams/buzz",
       "lang": "Python",
-      "stars": 23475,
+      "stars": 23503,
       "topics": [
         "whisper"
       ],
@@ -19486,33 +19426,12 @@
       "hasNotes": false
     },
     {
-      "slug": "NVIDIA/auto-ontology",
-      "owner": "NVIDIA",
-      "name": "auto-ontology",
-      "url": "https://github.com/NVIDIA/auto-ontology",
-      "lang": "Python",
-      "stars": 20111,
-      "topics": [],
-      "starredAt": "2026-11-30T02:44:01Z",
-      "links": [],
-      "oneLiner": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "what": "",
-      "howTo": [],
-      "reachFor": "",
-      "categories": [
-        "recently-starred"
-      ],
-      "primaryCategory": "recently-starred",
-      "group": {},
-      "hasNotes": false
-    },
-    {
       "slug": "magnitudedev/magnitude",
       "owner": "magnitudedev",
       "name": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "lang": "Rust",
-      "stars": 19413,
+      "stars": 20375,
       "topics": [],
       "starredAt": "2026-12-12T08:41:30Z",
       "links": [
@@ -19533,12 +19452,68 @@
       "hasNotes": false
     },
     {
+      "slug": "NVIDIA/auto-ontology",
+      "owner": "NVIDIA",
+      "name": "auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "lang": "Python",
+      "stars": 20254,
+      "topics": [],
+      "starredAt": "2026-11-30T02:44:01Z",
+      "links": [],
+      "oneLiner": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
+      "slug": "openbot-hub/openbot",
+      "owner": "openbot-hub",
+      "name": "openbot",
+      "url": "https://github.com/openbot-hub/openbot",
+      "lang": "TypeScript",
+      "stars": 17144,
+      "topics": [
+        "ai-agents",
+        "bun",
+        "codex",
+        "electron",
+        "local-first",
+        "macos",
+        "solidjs",
+        "typescript"
+      ],
+      "starredAt": "2026-11-18T03:31:07Z",
+      "links": [
+        {
+          "label": "site",
+          "url": "https://status.openbot.run/"
+        }
+      ],
+      "oneLiner": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
       "slug": "keycastr/keycastr",
       "owner": "keycastr",
       "name": "keycastr",
       "url": "https://github.com/keycastr/keycastr",
       "lang": "Objective-C",
-      "stars": 15227,
+      "stars": 15230,
       "topics": [],
       "starredAt": "2026-12-07T02:54:56Z",
       "links": [],
@@ -19559,7 +19534,7 @@
       "name": "skills",
       "url": "https://github.com/jakubkrehel/skills",
       "lang": "Markdown",
-      "stars": 14123,
+      "stars": 14181,
       "topics": [],
       "starredAt": "2026-12-08T09:58:12Z",
       "links": [
@@ -19585,7 +19560,7 @@
       "name": "stickman-video-director",
       "url": "https://github.com/doorlessai/stickman-video-director",
       "lang": "Python",
-      "stars": 11708,
+      "stars": 11931,
       "topics": [
         "agent-skills",
         "ai-animation-generator",
@@ -19632,7 +19607,7 @@
       "name": "sellbird",
       "url": "https://github.com/ethanplusai/sellbird",
       "lang": "Python",
-      "stars": 11129,
+      "stars": 11495,
       "topics": [
         "ai-agent",
         "autonomous-agent",
@@ -19676,7 +19651,7 @@
       "name": "Skills",
       "url": "https://github.com/MengTo/Skills",
       "lang": "HTML",
-      "stars": 10440,
+      "stars": 10524,
       "topics": [],
       "starredAt": "2026-12-05T10:07:31Z",
       "links": [],
@@ -19697,7 +19672,7 @@
       "name": "app-store-screenshots",
       "url": "https://github.com/ParthJadhav/app-store-screenshots",
       "lang": "TypeScript",
-      "stars": 8274,
+      "stars": 8291,
       "topics": [
         "agentic-ai",
         "apple",
@@ -19741,7 +19716,7 @@
       "name": "Guardrails",
       "url": "https://github.com/NVIDIA-NeMo/Guardrails",
       "lang": "Python",
-      "stars": 7697,
+      "stars": 7703,
       "topics": [
         "agents",
         "generative-ai",
@@ -19777,7 +19752,7 @@
       "name": "Sink",
       "url": "https://github.com/miantiao-me/Sink",
       "lang": "TypeScript",
-      "stars": 7338,
+      "stars": 7342,
       "topics": [
         "analytics",
         "bitly-alternative",
@@ -19813,7 +19788,7 @@
       "name": "shaders",
       "url": "https://github.com/shader-effects-inc/shaders",
       "lang": "TypeScript",
-      "stars": 6185,
+      "stars": 6188,
       "topics": [
         "cli",
         "javascript",
@@ -19844,12 +19819,33 @@
       "hasNotes": false
     },
     {
+      "slug": "baidu/Unlimited-SVG",
+      "owner": "baidu",
+      "name": "Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "lang": "Python",
+      "stars": 5373,
+      "topics": [],
+      "starredAt": "2026-12-15T02:49:53Z",
+      "links": [],
+      "oneLiner": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
       "slug": "priyankavergadia/GCPSketchnote",
       "owner": "priyankavergadia",
       "name": "GCPSketchnote",
       "url": "https://github.com/priyankavergadia/GCPSketchnote",
       "lang": null,
-      "stars": 5130,
+      "stars": 5132,
       "topics": [
         "gcp",
         "gcpsketchnote",
@@ -19878,7 +19874,7 @@
       "name": "hairline",
       "url": "https://github.com/lucasmarkes/hairline",
       "lang": "TypeScript",
-      "stars": 4921,
+      "stars": 4981,
       "topics": [
         "animation",
         "isometric",
@@ -19911,7 +19907,7 @@
       "name": "dembrandt",
       "url": "https://github.com/dembrandt/dembrandt",
       "lang": "TypeScript",
-      "stars": 4191,
+      "stars": 4262,
       "topics": [
         "brand-audits",
         "claude-code",
@@ -19953,12 +19949,47 @@
       "hasNotes": false
     },
     {
+      "slug": "Moh4696/cinematic-skill",
+      "owner": "Moh4696",
+      "name": "cinematic-skill",
+      "url": "https://github.com/Moh4696/cinematic-skill",
+      "lang": "Python",
+      "stars": 1943,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "documentary",
+        "explainer-video",
+        "motion-graphics",
+        "skia",
+        "video"
+      ],
+      "starredAt": "2026-12-03T23:57:37Z",
+      "links": [
+        {
+          "label": "site",
+          "url": "https://x.com/exploraX_"
+        }
+      ],
+      "oneLiner": "Agent skill for narrated cinematic films built entirely from code.",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
       "slug": "0sec-labs/0security",
       "owner": "0sec-labs",
       "name": "0security",
       "url": "https://github.com/0sec-labs/0security",
       "lang": "TypeScript",
-      "stars": 1926,
+      "stars": 1936,
       "topics": [
         "agent-security",
         "ai-agents",
@@ -19997,47 +20028,12 @@
       "hasNotes": false
     },
     {
-      "slug": "Moh4696/cinematic-skill",
-      "owner": "Moh4696",
-      "name": "cinematic-skill",
-      "url": "https://github.com/Moh4696/cinematic-skill",
-      "lang": "Python",
-      "stars": 1882,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "documentary",
-        "explainer-video",
-        "motion-graphics",
-        "skia",
-        "video"
-      ],
-      "starredAt": "2026-12-03T23:57:37Z",
-      "links": [
-        {
-          "label": "site",
-          "url": "https://x.com/exploraX_"
-        }
-      ],
-      "oneLiner": "Agent skill for narrated cinematic films built entirely from code.",
-      "what": "",
-      "howTo": [],
-      "reachFor": "",
-      "categories": [
-        "recently-starred"
-      ],
-      "primaryCategory": "recently-starred",
-      "group": {},
-      "hasNotes": false
-    },
-    {
       "slug": "EL4CTEO/rust-blender-mcp",
       "owner": "EL4CTEO",
       "name": "rust-blender-mcp",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "lang": "Rust",
-      "stars": 1457,
+      "stars": 1513,
       "topics": [
         "3d",
         "3d-modeling",
@@ -20074,7 +20070,7 @@
       "name": "SlopMonster",
       "url": "https://github.com/ItsssssJack/SlopMonster",
       "lang": "Python",
-      "stars": 1398,
+      "stars": 1409,
       "topics": [],
       "starredAt": "2026-12-06T04:11:59Z",
       "links": [],
@@ -20095,7 +20091,7 @@
       "name": "Awwwards-mcp",
       "url": "https://github.com/INSANE0777/Awwwards-mcp",
       "lang": "TypeScript",
-      "stars": 1206,
+      "stars": 1223,
       "topics": [
         "ai-agents",
         "awwwards",
@@ -20133,7 +20129,7 @@
       "name": "openverse",
       "url": "https://github.com/WordPress/openverse",
       "lang": "Python",
-      "stars": 1160,
+      "stars": 1189,
       "topics": [
         "creative-commons",
         "hacktoberfest",
@@ -20162,12 +20158,45 @@
       "hasNotes": false
     },
     {
+      "slug": "JamesDimachkie/make-the-film",
+      "owner": "JamesDimachkie",
+      "name": "make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "lang": null,
+      "stars": 870,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "creative-coding",
+        "cursor",
+        "ffmpeg",
+        "motion-graphics",
+        "opengl",
+        "shaders",
+        "video",
+        "video-generation"
+      ],
+      "starredAt": "2026-12-06T05:12:43Z",
+      "links": [],
+      "oneLiner": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "what": "",
+      "howTo": [],
+      "reachFor": "",
+      "categories": [
+        "recently-starred"
+      ],
+      "primaryCategory": "recently-starred",
+      "group": {},
+      "hasNotes": false
+    },
+    {
       "slug": "jwuthri-cloud/Tracely-ai",
       "owner": "jwuthri-cloud",
       "name": "Tracely-ai",
       "url": "https://github.com/jwuthri-cloud/Tracely-ai",
       "lang": "Python",
-      "stars": 843,
+      "stars": 842,
       "topics": [
         "agent-evaluation",
         "ai-agents",
@@ -20204,45 +20233,12 @@
       "hasNotes": false
     },
     {
-      "slug": "JamesDimachkie/make-the-film",
-      "owner": "JamesDimachkie",
-      "name": "make-the-film",
-      "url": "https://github.com/JamesDimachkie/make-the-film",
-      "lang": null,
-      "stars": 841,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "creative-coding",
-        "cursor",
-        "ffmpeg",
-        "motion-graphics",
-        "opengl",
-        "shaders",
-        "video",
-        "video-generation"
-      ],
-      "starredAt": "2026-12-06T05:12:43Z",
-      "links": [],
-      "oneLiner": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-      "what": "",
-      "howTo": [],
-      "reachFor": "",
-      "categories": [
-        "recently-starred"
-      ],
-      "primaryCategory": "recently-starred",
-      "group": {},
-      "hasNotes": false
-    },
-    {
       "slug": "EricTechPro/super-board",
       "owner": "EricTechPro",
       "name": "super-board",
       "url": "https://github.com/EricTechPro/super-board",
       "lang": "HTML",
-      "stars": 826,
+      "stars": 834,
       "topics": [
         "agentic-coding",
         "ai",
@@ -20283,7 +20279,7 @@
       "name": "MotionClone",
       "url": "https://github.com/blixvip/MotionClone",
       "lang": "Python",
-      "stars": 727,
+      "stars": 733,
       "topics": [
         "after-effects-alternative",
         "ai-video",
@@ -20330,7 +20326,7 @@
       "name": "ohmyrust",
       "url": "https://github.com/agnogad/ohmyrust",
       "lang": "Rust",
-      "stars": 537,
+      "stars": 553,
       "topics": [
         "agent-skill",
         "antigravity",
@@ -20366,7 +20362,7 @@
       "name": "trina-ax",
       "url": "https://github.com/trina-app/trina-ax",
       "lang": "TypeScript",
-      "stars": 525,
+      "stars": 526,
       "topics": [
         "agent-skills",
         "ai-workspace",
@@ -20404,7 +20400,7 @@
       "name": "oathburn",
       "url": "https://github.com/Oathbreaker-AI/oathburn",
       "lang": "Python",
-      "stars": 484,
+      "stars": 506,
       "topics": [
         "abliterated",
         "abliterated-llm",
@@ -20441,7 +20437,7 @@
       "name": "dembrandt-skills",
       "url": "https://github.com/dembrandt/dembrandt-skills",
       "lang": "JavaScript",
-      "stars": 260,
+      "stars": 261,
       "topics": [
         "accessibility",
         "agent-skills",
@@ -20487,7 +20483,7 @@
       "name": "agent-pentest-skills",
       "url": "https://github.com/frendysanusi/agent-pentest-skills",
       "lang": "Python",
-      "stars": 98,
+      "stars": 99,
       "topics": [
         "agent-skills",
         "claude-ai",
@@ -20515,7 +20511,7 @@
       "name": "ARTIFEX",
       "url": "https://github.com/sebastianmkk/ARTIFEX",
       "lang": "Go",
-      "stars": 86,
+      "stars": 87,
       "topics": [],
       "starredAt": "2026-10-28T09:46:40Z",
       "links": [],
@@ -20556,7 +20552,7 @@
       "intro": "Agent CLIs, multi-agent workspaces, Claude Code/Codex add-ons, personal bot apps and applied agent projects. 29 repos.",
       "section": "AI & Agents",
       "groups": [],
-      "count": 29,
+      "count": 28,
       "order": 1
     },
     {
@@ -20630,7 +20626,7 @@
       "intro": "Linters, static analyzers, AI code-understanding tools, terminals, Mac utilities and a few libraries/starters. 34 repos.",
       "section": "Build & Ship",
       "groups": [],
-      "count": 34,
+      "count": 33,
       "order": 6
     },
     {
@@ -20666,7 +20662,7 @@
       "intro": "Diagram tools, whiteboards and agent skills that turn code or ideas into visuals. 13 repos.",
       "section": "Build & Ship",
       "groups": [],
-      "count": 13,
+      "count": 12,
       "order": 9
     },
     {
@@ -20784,7 +20780,7 @@
       "intro": "Starred after the last Notion update. Notes coming soon.",
       "section": "New",
       "groups": [],
-      "count": 49,
+      "count": 52,
       "order": 9007199254740991
     }
   ]
