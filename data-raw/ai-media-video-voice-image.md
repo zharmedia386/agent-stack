@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/41c
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎬"}</iconMetadata>
 <content>
-Tools for making video, voice, motion and images: local apps, agent skills that turn Claude Code into a video studio, code-made animation kits, image-generation skills, 3D/Blender helpers and prompt collections. 56 repos.
+Tools for making video, voice, motion and images: local apps, agent skills that turn Claude Code into a video studio, code-made animation kits, image-generation skills, 3D/Blender helpers and prompt collections. 57 repos.
 
 ## Overview
 
@@ -50,6 +50,7 @@ Tools for making video, voice, motion and images: local apps, agent skills that 
 | [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c#41ce82f897e581e198d9f6e2dc547d64) | Agent-made product launch films with composed music and click-to-edit | JavaScript | 2.9k |
 | [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c#41ce82f897e581f89d84f56a90ff8a07) | Motion-designer skill: promos, kinetic type, explainers as one index.html | HTML | 2.5k |
 | [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c#41ce82f897e5813794e2c48b3d3cb57b) | Agent skill that upgrades mid AI motion videos | JavaScript | 1.7k |
+| [blixvip/MotionClone](https://github.com/blixvip/MotionClone) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c) | Rebuild a reference video as an editable HyperFrames project | Python | 721 |
 | [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c#41ce82f897e58135b47cf66160990be7) | Raw talking-head take in, finished reel out | Python | 609 |
 | [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c#41ce82f897e581539e51c090d9d5adce) | Long video to scored vertical shorts with animated captions | Python | 427 |
 | [talsiach/take-one](https://github.com/talsiach/take-one) · [Details ↓](https://app.notion.com/p/41ce82f897e581d8b023c60e41b8d04c#41ce82f897e5812a9078e5cb2cdf90d4) | Launch videos, ads and music videos from one line, with a review room | HTML | 357 |
@@ -512,6 +513,23 @@ bash ~/.claude/skills/motionmaxxing/install.sh   # checks requirements only
 ```
 
 - <b>Reach for it when:</b> You already make videos with HyperFrames/GSAP and they look generic.
+
+#### blixvip/MotionClone
+
+- Link: [github](https://github.com/blixvip/MotionClone) · [site](https://motionclone.lol)
+- ⭐ 721 · Python
+- <b>What:</b> Takes a reference clip (link or upload) and rebuilds it as an editable HyperFrames project, plays original and rebuild side by side, and exports an MP4. Uses your own ChatGPT/Codex login, no API key. The README documents Windows only.
+- <b>How to use:</b>
+
+```powershell
+git clone https://github.com/blixvip/MotionClone.git
+cd MotionClone
+codex login
+.\start.ps1
+# opens http://127.0.0.1:4319
+```
+
+- <b>Reach for it when:</b> You want motion graphics from a reference ad as code you can edit, not a screen recording.
 
 #### kurbaitaev/ghost-editor
 
